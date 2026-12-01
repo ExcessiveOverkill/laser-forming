@@ -1,0 +1,43 @@
+[
+ {
+  "project": "basic hexagon cup",
+  "dxf": "basic hexagon cup.dxf",
+  "material": "1 mm stainless steel",
+  "bend": 1,
+  "bend_key": "-13.937,25.644,13.937,25.644",
+  "target_angle": 90.0,
+  "measured_angle": 92.0,
+  "error": 2.0,
+  "radius": 0.5,
+  "width_mm": 27.87399590586814,
+  "width_used_mm": 27.87399590586814,
+  "lines": 71,
+  "passes_per_line": 1,
+  "total_passes": 71,
+  "line_spacing": 0.01,
+  "pass_offset": 0.01,
+  "calc_lines": 71,
+  "calc_passes_per_line": 1,
+  "calc_spacing": 0.01,
+  "line_len_min": 37.87399590586814,
+  "line_len_max": 37.87399590586814,
+  "laser_length_mm": 2689.0537093166386,
+  "extension": 5.0,
+  "precise_length": false,
+  "alternate_direction": false,
+  "line_order": "away",
+  "flange_flip": false,
+  "group": null,
+  "group_bends": [
+   1
+  ],
+  "bend_speed": 45.0,
+  "bend_accel": 1000.0,
+  "bend_delay": 0.0,
+  "est_bend_time_s": 62.951749095925315,
+  "overrides": {},
+  "note": "standard 1mm",
+  "id": "37cd4776d50c",
+  "recorded": "2026-11-16 19:13:04"
+ }
+]

@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Coupon scans (about 140 MB, not in the repo; put your own here)
+*.tif
+*.tiff
+
+# Generated / large outputs (re-create with bend_analyzer.py)
+python/out/*_annotated.png
+python/out/crop.png
+
+# Third-party material that must not be committed (see docs/THIRD_PARTY.md)
+C260608-1201/
+Mlaser-*/
+*.pdf
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db

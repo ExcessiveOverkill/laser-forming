@@ -1,0 +1,9 @@
+# Needed by bend_analyzer.py and plot_bend_data.py only.
+# The CAM app (laser_forming_app.py) and bend_calculator.py use just the standard library.
+opencv-python-headless
+numpy
+scipy
+scikit-image
+pillow
+tifffile
+matplotlib

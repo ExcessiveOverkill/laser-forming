@@ -1,0 +1,258 @@
+scFlie
+9
+<Begin Graphs>
+5
+####graph NO:1
+8
+0.010000
+<Glyphs>
+50.000000
+10.000000,10.000000
+60.000000,10.000000
+10.000000,10.000000
+60.000000,10.000000
+1
+####Gly: 1
+1
+2
+10.000000,10.000000
+60.000000,10.000000
+0
+6553645
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+0
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####graph NO:2
+8
+0.010000
+<Glyphs>
+50.000000
+10.000000,10.000000
+60.000000,10.000000
+10.000000,10.000000
+60.000000,10.000000
+1
+####Gly: 1
+1
+2
+10.000000,10.000000
+60.000000,10.000000
+0
+6553645
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+0
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####graph NO:3
+8
+0.010000
+<Glyphs>
+50.000000
+10.000000,10.000000
+60.000000,10.000000
+10.000000,10.000000
+60.000000,10.000000
+1
+####Gly: 1
+1
+2
+10.000000,10.000000
+60.000000,10.000000
+0
+6553645
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+0
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####graph NO:4
+8
+0.010000
+<Glyphs>
+50.000000
+10.000000,10.000000
+60.000000,10.000000
+10.000000,10.000000
+60.000000,10.000000
+1
+####Gly: 1
+1
+2
+10.000000,10.000000
+60.000000,10.000000
+0
+6553645
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+0
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####graph NO:5
+8
+0.010000
+<Glyphs>
+50.000000
+10.000000,10.000000
+60.000000,10.000000
+10.000000,10.000000
+60.000000,10.000000
+1
+####Gly: 1
+1
+2
+10.000000,10.000000
+60.000000,10.000000
+0
+6553645
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+0
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+<End Graphs>
+<Begin Vision>
+0
+<End Vision>
+0
+0.0
+0.000000,0.000000
+0.000000,0.000000
+eof

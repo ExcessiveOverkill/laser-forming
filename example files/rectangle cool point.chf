@@ -1,0 +1,70 @@
+scFlie
+9
+<Begin Graphs>
+1
+####graph NO:1
+8
+0.010000
+<Glyphs>
+117.094972
+10.000000,10.000000
+48.547486,30.000000
+10.000000,30.000000
+10.000000,30.000000
+1
+####Gly: 1
+1
+6
+1
+4
+10.000000,30.000000
+0.0
+48.547486,30.000000
+0.0
+48.547486,10.000000
+0.0
+10.000000,10.000000
+0.0
+6553645
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+0
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+1
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+1
+0.166584
+<End coolPos Para>
+<End Crafts>
+<End Graphs>
+<Begin Vision>
+0
+<End Vision>
+0
+0.0
+0.000000,0.000000
+0.000000,0.000000
+eof

@@ -1,0 +1,17214 @@
+scFlie
+9
+<Begin Graphs>
+8
+####graph NO:1
+8
+0.010000
+<Glyphs>
+364.036052
+609.085000,318.734000
+711.119509,393.257539
+632.631758,368.695770
+632.631758,368.695770
+16
+####Gly: 1
+1
+3
+634.540485,368.776655
+1.910440
+-3.099241
+0.785398
+####Gly: 2
+1
+2
+635.891370,370.127539
+635.891370,393.257539
+0
+####Gly: 3
+1
+2
+635.891370,393.257539
+658.751370,393.257539
+0
+####Gly: 4
+1
+2
+658.751370,393.257539
+658.751370,370.127539
+0
+####Gly: 5
+1
+3
+660.102255,368.776655
+1.910440
+2.356194
+6.240834
+####Gly: 6
+1
+2
+662.010981,368.695770
+711.119509,368.695770
+0
+####Gly: 7
+1
+2
+711.119509,368.695770
+711.119509,343.295770
+0
+####Gly: 8
+1
+2
+711.119509,343.295770
+687.572751,343.295770
+0
+####Gly: 9
+1
+3
+685.664024,343.214885
+1.910440
+0.042351
+3.926991
+####Gly: 10
+1
+2
+684.313139,341.864000
+684.313139,318.734000
+0
+####Gly: 11
+1
+2
+684.313139,318.734000
+661.453139,318.734000
+0
+####Gly: 12
+1
+2
+661.453139,318.734000
+661.453139,341.864000
+0
+####Gly: 13
+1
+3
+660.102255,343.214885
+1.910440
+-0.785398
+3.099242
+####Gly: 14
+1
+2
+658.193528,343.295770
+609.085000,343.295770
+0
+####Gly: 15
+1
+2
+609.085000,343.295770
+609.085000,368.695770
+0
+####Gly: 16
+1
+2
+609.085000,368.695770
+632.631758,368.695770
+0
+1081524371
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+0
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+4
+0.221653
+0.500000
+0.223658
+0.500000
+0.721633
+0.500000
+0.723663
+0.500000
+8
+0.220966
+0.222339
+0.222972
+0.224345
+0.720946
+0.722319
+0.722976
+0.724350
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####graph NO:2
+8
+0.010000
+<Glyphs>
+12.003649
+683.753584,341.304445
+687.574464,345.125325
+687.574464,343.214885
+687.574464,343.214885
+1
+####Gly: 1
+1
+4
+685.664024,343.214885
+1.910440
+1077922684
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+0
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####graph NO:3
+8
+0.010000
+<Glyphs>
+12.003649
+632.630045,366.866215
+636.450925,370.687095
+636.450925,368.776655
+636.450925,368.776655
+1
+####Gly: 1
+1
+4
+634.540485,368.776655
+1.910440
+1077922048
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+0
+2
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####graph NO:4
+9
+2318.790977
+631.416699,368.416655
+663.226040,369.136655
+122.331699,150.402655
+154.141040,149.682655
+73
+####Group elem NO:1
+0.010000
+<Glyphs>
+31.809341
+631.416699,369.136655
+663.226040,369.136655
+631.416699,369.136655
+663.226040,369.136655
+1
+####Gly: 1
+1
+2
+631.416699,369.136655
+663.226040,369.136655
+0
+1077923632
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:2
+0.010000
+<Glyphs>
+31.805559
+631.418590,369.126655
+663.224149,369.126655
+631.418590,369.126655
+663.224149,369.126655
+1
+####Gly: 1
+1
+2
+631.418590,369.126655
+663.224149,369.126655
+0
+1077923385
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:3
+0.010000
+<Glyphs>
+31.801887
+631.420426,369.116655
+663.222313,369.116655
+631.420426,369.116655
+663.222313,369.116655
+1
+####Gly: 1
+1
+2
+631.420426,369.116655
+663.222313,369.116655
+0
+1077923144
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:4
+0.010000
+<Glyphs>
+31.798325
+631.422207,369.106655
+663.220532,369.106655
+631.422207,369.106655
+663.220532,369.106655
+1
+####Gly: 1
+1
+2
+631.422207,369.106655
+663.220532,369.106655
+0
+1077922911
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:5
+0.010000
+<Glyphs>
+31.794872
+631.423934,369.096655
+663.218806,369.096655
+631.423934,369.096655
+663.218806,369.096655
+1
+####Gly: 1
+1
+2
+631.423934,369.096655
+663.218806,369.096655
+0
+1077922684
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:6
+0.010000
+<Glyphs>
+31.791528
+631.425605,369.086655
+663.217134,369.086655
+631.425605,369.086655
+663.217134,369.086655
+1
+####Gly: 1
+1
+2
+631.425605,369.086655
+663.217134,369.086655
+0
+1077922465
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:7
+0.010000
+<Glyphs>
+31.788294
+631.427223,369.076655
+663.215517,369.076655
+631.427223,369.076655
+663.215517,369.076655
+1
+####Gly: 1
+1
+2
+631.427223,369.076655
+663.215517,369.076655
+0
+1077922253
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:8
+0.010000
+<Glyphs>
+31.785168
+631.428786,369.066655
+663.213954,369.066655
+631.428786,369.066655
+663.213954,369.066655
+1
+####Gly: 1
+1
+2
+631.428786,369.066655
+663.213954,369.066655
+0
+1077922048
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:9
+0.010000
+<Glyphs>
+31.782151
+631.430294,369.056655
+663.212445,369.056655
+631.430294,369.056655
+663.212445,369.056655
+1
+####Gly: 1
+1
+2
+631.430294,369.056655
+663.212445,369.056655
+0
+1077921851
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:10
+0.010000
+<Glyphs>
+31.779242
+631.431749,369.046655
+663.210990,369.046655
+631.431749,369.046655
+663.210990,369.046655
+1
+####Gly: 1
+1
+2
+631.431749,369.046655
+663.210990,369.046655
+0
+1077921660
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:11
+0.010000
+<Glyphs>
+31.776440
+631.433150,369.036655
+663.209590,369.036655
+631.433150,369.036655
+663.209590,369.036655
+1
+####Gly: 1
+1
+2
+631.433150,369.036655
+663.209590,369.036655
+0
+1077921476
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:12
+0.010000
+<Glyphs>
+31.773747
+631.434496,369.026655
+663.208243,369.026655
+631.434496,369.026655
+663.208243,369.026655
+1
+####Gly: 1
+1
+2
+631.434496,369.026655
+663.208243,369.026655
+0
+1077921300
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:13
+0.010000
+<Glyphs>
+31.771160
+631.435789,369.016655
+663.206950,369.016655
+631.435789,369.016655
+663.206950,369.016655
+1
+####Gly: 1
+1
+2
+631.435789,369.016655
+663.206950,369.016655
+0
+1077921130
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:14
+0.010000
+<Glyphs>
+31.768681
+631.437029,369.006655
+663.205710,369.006655
+631.437029,369.006655
+663.205710,369.006655
+1
+####Gly: 1
+1
+2
+631.437029,369.006655
+663.205710,369.006655
+0
+1077920968
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:15
+0.010000
+<Glyphs>
+31.766309
+631.438215,368.996655
+663.204524,368.996655
+631.438215,368.996655
+663.204524,368.996655
+1
+####Gly: 1
+1
+2
+631.438215,368.996655
+663.204524,368.996655
+0
+1077920812
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:16
+0.010000
+<Glyphs>
+31.764044
+631.439348,368.986655
+663.203392,368.986655
+631.439348,368.986655
+663.203392,368.986655
+1
+####Gly: 1
+1
+2
+631.439348,368.986655
+663.203392,368.986655
+0
+1077920664
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:17
+0.010000
+<Glyphs>
+31.761886
+631.440427,368.976655
+663.202312,368.976655
+631.440427,368.976655
+663.202312,368.976655
+1
+####Gly: 1
+1
+2
+631.440427,368.976655
+663.202312,368.976655
+0
+1077920522
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:18
+0.010000
+<Glyphs>
+31.759833
+631.441453,368.966655
+663.201286,368.966655
+631.441453,368.966655
+663.201286,368.966655
+1
+####Gly: 1
+1
+2
+631.441453,368.966655
+663.201286,368.966655
+0
+1077920388
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:19
+0.010000
+<Glyphs>
+31.757888
+631.442426,368.956655
+663.200313,368.956655
+631.442426,368.956655
+663.200313,368.956655
+1
+####Gly: 1
+1
+2
+631.442426,368.956655
+663.200313,368.956655
+0
+1077920260
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:20
+0.010000
+<Glyphs>
+31.756048
+631.443346,368.946655
+663.199394,368.946655
+631.443346,368.946655
+663.199394,368.946655
+1
+####Gly: 1
+1
+2
+631.443346,368.946655
+663.199394,368.946655
+0
+1077920140
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:21
+0.010000
+<Glyphs>
+31.754314
+631.444213,368.936655
+663.198527,368.936655
+631.444213,368.936655
+663.198527,368.936655
+1
+####Gly: 1
+1
+2
+631.444213,368.936655
+663.198527,368.936655
+0
+1077920026
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:22
+0.010000
+<Glyphs>
+31.752686
+631.445027,368.926655
+663.197713,368.926655
+631.445027,368.926655
+663.197713,368.926655
+1
+####Gly: 1
+1
+2
+631.445027,368.926655
+663.197713,368.926655
+0
+1077919920
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:23
+0.010000
+<Glyphs>
+31.751164
+631.445788,368.916655
+663.196951,368.916655
+631.445788,368.916655
+663.196951,368.916655
+1
+####Gly: 1
+1
+2
+631.445788,368.916655
+663.196951,368.916655
+0
+1077919820
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:24
+0.010000
+<Glyphs>
+31.749747
+631.446496,368.906655
+663.196243,368.906655
+631.446496,368.906655
+663.196243,368.906655
+1
+####Gly: 1
+1
+2
+631.446496,368.906655
+663.196243,368.906655
+0
+1077919727
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:25
+0.010000
+<Glyphs>
+31.748435
+631.447152,368.896655
+663.195587,368.896655
+631.447152,368.896655
+663.195587,368.896655
+1
+####Gly: 1
+1
+2
+631.447152,368.896655
+663.195587,368.896655
+0
+1077919641
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:26
+0.010000
+<Glyphs>
+31.747229
+631.447755,368.886655
+663.194984,368.886655
+631.447755,368.886655
+663.194984,368.886655
+1
+####Gly: 1
+1
+2
+631.447755,368.886655
+663.194984,368.886655
+0
+1077919562
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:27
+0.010000
+<Glyphs>
+31.746128
+631.448306,368.876655
+663.194434,368.876655
+631.448306,368.876655
+663.194434,368.876655
+1
+####Gly: 1
+1
+2
+631.448306,368.876655
+663.194434,368.876655
+0
+1077919490
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:28
+0.010000
+<Glyphs>
+31.745133
+631.448803,368.866655
+663.193936,368.866655
+631.448803,368.866655
+663.193936,368.866655
+1
+####Gly: 1
+1
+2
+631.448803,368.866655
+663.193936,368.866655
+0
+1077919425
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:29
+0.010000
+<Glyphs>
+31.744242
+631.449249,368.856655
+663.193491,368.856655
+631.449249,368.856655
+663.193491,368.856655
+1
+####Gly: 1
+1
+2
+631.449249,368.856655
+663.193491,368.856655
+0
+1077919366
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:30
+0.010000
+<Glyphs>
+31.743456
+631.449642,368.846655
+663.193098,368.846655
+631.449642,368.846655
+663.193098,368.846655
+1
+####Gly: 1
+1
+2
+631.449642,368.846655
+663.193098,368.846655
+0
+1077919315
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:31
+0.010000
+<Glyphs>
+31.742775
+631.449982,368.836655
+663.192757,368.836655
+631.449982,368.836655
+663.192757,368.836655
+1
+####Gly: 1
+1
+2
+631.449982,368.836655
+663.192757,368.836655
+0
+1077919270
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:32
+0.010000
+<Glyphs>
+31.742199
+631.450270,368.826655
+663.192469,368.826655
+631.450270,368.826655
+663.192469,368.826655
+1
+####Gly: 1
+1
+2
+631.450270,368.826655
+663.192469,368.826655
+0
+1077919232
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:33
+0.010000
+<Glyphs>
+31.741728
+631.450506,368.816655
+663.192234,368.816655
+631.450506,368.816655
+663.192234,368.816655
+1
+####Gly: 1
+1
+2
+631.450506,368.816655
+663.192234,368.816655
+0
+1077919201
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:34
+0.010000
+<Glyphs>
+31.741361
+631.450689,368.806655
+663.192050,368.806655
+631.450689,368.806655
+663.192050,368.806655
+1
+####Gly: 1
+1
+2
+631.450689,368.806655
+663.192050,368.806655
+0
+1077919177
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:35
+0.010000
+<Glyphs>
+31.741100
+631.450820,368.796655
+663.191920,368.796655
+631.450820,368.796655
+663.191920,368.796655
+1
+####Gly: 1
+1
+2
+631.450820,368.796655
+663.191920,368.796655
+0
+1077919160
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:36
+0.010000
+<Glyphs>
+31.740943
+631.450898,368.786655
+663.191841,368.786655
+631.450898,368.786655
+663.191841,368.786655
+1
+####Gly: 1
+1
+2
+631.450898,368.786655
+663.191841,368.786655
+0
+1077919150
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:37
+0.010000
+<Glyphs>
+31.740890
+631.450925,368.776655
+663.191815,368.776655
+631.450925,368.776655
+663.191815,368.776655
+1
+####Gly: 1
+1
+2
+631.450925,368.776655
+663.191815,368.776655
+0
+1077919146
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:38
+0.010000
+<Glyphs>
+31.740943
+631.450898,368.766655
+663.191841,368.766655
+631.450898,368.766655
+663.191841,368.766655
+1
+####Gly: 1
+1
+2
+631.450898,368.766655
+663.191841,368.766655
+0
+1077919150
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:39
+0.010000
+<Glyphs>
+31.741100
+631.450820,368.756655
+663.191920,368.756655
+631.450820,368.756655
+663.191920,368.756655
+1
+####Gly: 1
+1
+2
+631.450820,368.756655
+663.191920,368.756655
+0
+1077919160
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:40
+0.010000
+<Glyphs>
+31.741361
+631.450689,368.746655
+663.192050,368.746655
+631.450689,368.746655
+663.192050,368.746655
+1
+####Gly: 1
+1
+2
+631.450689,368.746655
+663.192050,368.746655
+0
+1077919177
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:41
+0.010000
+<Glyphs>
+31.741728
+631.450506,368.736655
+663.192234,368.736655
+631.450506,368.736655
+663.192234,368.736655
+1
+####Gly: 1
+1
+2
+631.450506,368.736655
+663.192234,368.736655
+0
+1077919201
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:42
+0.010000
+<Glyphs>
+31.742199
+631.450270,368.726655
+663.192469,368.726655
+631.450270,368.726655
+663.192469,368.726655
+1
+####Gly: 1
+1
+2
+631.450270,368.726655
+663.192469,368.726655
+0
+1077919232
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:43
+0.010000
+<Glyphs>
+31.742775
+631.449982,368.716655
+663.192757,368.716655
+631.449982,368.716655
+663.192757,368.716655
+1
+####Gly: 1
+1
+2
+631.449982,368.716655
+663.192757,368.716655
+0
+1077919270
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:44
+0.010000
+<Glyphs>
+31.743456
+631.449642,368.706655
+663.193098,368.706655
+631.449642,368.706655
+663.193098,368.706655
+1
+####Gly: 1
+1
+2
+631.449642,368.706655
+663.193098,368.706655
+0
+1077919315
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:45
+0.010000
+<Glyphs>
+31.744242
+631.449249,368.696655
+663.193491,368.696655
+631.449249,368.696655
+663.193491,368.696655
+1
+####Gly: 1
+1
+2
+631.449249,368.696655
+663.193491,368.696655
+0
+1077919366
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:46
+0.010000
+<Glyphs>
+31.745133
+631.448803,368.686655
+663.193936,368.686655
+631.448803,368.686655
+663.193936,368.686655
+1
+####Gly: 1
+1
+2
+631.448803,368.686655
+663.193936,368.686655
+0
+1077919425
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:47
+0.010000
+<Glyphs>
+31.746128
+631.448306,368.676655
+663.194434,368.676655
+631.448306,368.676655
+663.194434,368.676655
+1
+####Gly: 1
+1
+2
+631.448306,368.676655
+663.194434,368.676655
+0
+1077919490
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:48
+0.010000
+<Glyphs>
+31.747229
+631.447755,368.666655
+663.194984,368.666655
+631.447755,368.666655
+663.194984,368.666655
+1
+####Gly: 1
+1
+2
+631.447755,368.666655
+663.194984,368.666655
+0
+1077919562
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:49
+0.010000
+<Glyphs>
+31.748435
+631.447152,368.656655
+663.195587,368.656655
+631.447152,368.656655
+663.195587,368.656655
+1
+####Gly: 1
+1
+2
+631.447152,368.656655
+663.195587,368.656655
+0
+1077919641
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:50
+0.010000
+<Glyphs>
+31.749747
+631.446496,368.646655
+663.196243,368.646655
+631.446496,368.646655
+663.196243,368.646655
+1
+####Gly: 1
+1
+2
+631.446496,368.646655
+663.196243,368.646655
+0
+1077919727
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:51
+0.010000
+<Glyphs>
+31.751164
+631.445788,368.636655
+663.196951,368.636655
+631.445788,368.636655
+663.196951,368.636655
+1
+####Gly: 1
+1
+2
+631.445788,368.636655
+663.196951,368.636655
+0
+1077919820
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:52
+0.010000
+<Glyphs>
+31.752686
+631.445027,368.626655
+663.197713,368.626655
+631.445027,368.626655
+663.197713,368.626655
+1
+####Gly: 1
+1
+2
+631.445027,368.626655
+663.197713,368.626655
+0
+1077919920
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:53
+0.010000
+<Glyphs>
+31.754314
+631.444213,368.616655
+663.198527,368.616655
+631.444213,368.616655
+663.198527,368.616655
+1
+####Gly: 1
+1
+2
+631.444213,368.616655
+663.198527,368.616655
+0
+1077920026
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:54
+0.010000
+<Glyphs>
+31.756048
+631.443346,368.606655
+663.199394,368.606655
+631.443346,368.606655
+663.199394,368.606655
+1
+####Gly: 1
+1
+2
+631.443346,368.606655
+663.199394,368.606655
+0
+1077920140
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:55
+0.010000
+<Glyphs>
+31.757888
+631.442426,368.596655
+663.200313,368.596655
+631.442426,368.596655
+663.200313,368.596655
+1
+####Gly: 1
+1
+2
+631.442426,368.596655
+663.200313,368.596655
+0
+1077920260
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:56
+0.010000
+<Glyphs>
+31.759833
+631.441453,368.586655
+663.201286,368.586655
+631.441453,368.586655
+663.201286,368.586655
+1
+####Gly: 1
+1
+2
+631.441453,368.586655
+663.201286,368.586655
+0
+1077920388
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:57
+0.010000
+<Glyphs>
+31.761886
+631.440427,368.576655
+663.202312,368.576655
+631.440427,368.576655
+663.202312,368.576655
+1
+####Gly: 1
+1
+2
+631.440427,368.576655
+663.202312,368.576655
+0
+1077920522
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:58
+0.010000
+<Glyphs>
+31.764044
+631.439348,368.566655
+663.203392,368.566655
+631.439348,368.566655
+663.203392,368.566655
+1
+####Gly: 1
+1
+2
+631.439348,368.566655
+663.203392,368.566655
+0
+1077920664
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:59
+0.010000
+<Glyphs>
+31.766309
+631.438215,368.556655
+663.204524,368.556655
+631.438215,368.556655
+663.204524,368.556655
+1
+####Gly: 1
+1
+2
+631.438215,368.556655
+663.204524,368.556655
+0
+1077920812
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:60
+0.010000
+<Glyphs>
+31.768681
+631.437029,368.546655
+663.205710,368.546655
+631.437029,368.546655
+663.205710,368.546655
+1
+####Gly: 1
+1
+2
+631.437029,368.546655
+663.205710,368.546655
+0
+1077920968
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:61
+0.010000
+<Glyphs>
+31.771160
+631.435789,368.536655
+663.206950,368.536655
+631.435789,368.536655
+663.206950,368.536655
+1
+####Gly: 1
+1
+2
+631.435789,368.536655
+663.206950,368.536655
+0
+1077921130
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:62
+0.010000
+<Glyphs>
+31.773747
+631.434496,368.526655
+663.208243,368.526655
+631.434496,368.526655
+663.208243,368.526655
+1
+####Gly: 1
+1
+2
+631.434496,368.526655
+663.208243,368.526655
+0
+1077921300
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:63
+0.010000
+<Glyphs>
+31.776440
+631.433150,368.516655
+663.209590,368.516655
+631.433150,368.516655
+663.209590,368.516655
+1
+####Gly: 1
+1
+2
+631.433150,368.516655
+663.209590,368.516655
+0
+1077921476
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:64
+0.010000
+<Glyphs>
+31.779242
+631.431749,368.506655
+663.210990,368.506655
+631.431749,368.506655
+663.210990,368.506655
+1
+####Gly: 1
+1
+2
+631.431749,368.506655
+663.210990,368.506655
+0
+1077921660
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:65
+0.010000
+<Glyphs>
+31.782151
+631.430294,368.496655
+663.212445,368.496655
+631.430294,368.496655
+663.212445,368.496655
+1
+####Gly: 1
+1
+2
+631.430294,368.496655
+663.212445,368.496655
+0
+1077921851
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:66
+0.010000
+<Glyphs>
+31.785168
+631.428786,368.486655
+663.213954,368.486655
+631.428786,368.486655
+663.213954,368.486655
+1
+####Gly: 1
+1
+2
+631.428786,368.486655
+663.213954,368.486655
+0
+1077922048
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:67
+0.010000
+<Glyphs>
+31.788294
+631.427223,368.476655
+663.215517,368.476655
+631.427223,368.476655
+663.215517,368.476655
+1
+####Gly: 1
+1
+2
+631.427223,368.476655
+663.215517,368.476655
+0
+1077922253
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:68
+0.010000
+<Glyphs>
+31.791528
+631.425605,368.466655
+663.217134,368.466655
+631.425605,368.466655
+663.217134,368.466655
+1
+####Gly: 1
+1
+2
+631.425605,368.466655
+663.217134,368.466655
+0
+1077922465
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:69
+0.010000
+<Glyphs>
+31.794872
+631.423934,368.456655
+663.218806,368.456655
+631.423934,368.456655
+663.218806,368.456655
+1
+####Gly: 1
+1
+2
+631.423934,368.456655
+663.218806,368.456655
+0
+1077922684
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:70
+0.010000
+<Glyphs>
+31.798325
+631.422207,368.446655
+663.220532,368.446655
+631.422207,368.446655
+663.220532,368.446655
+1
+####Gly: 1
+1
+2
+631.422207,368.446655
+663.220532,368.446655
+0
+1077922911
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:71
+0.010000
+<Glyphs>
+31.801887
+631.420426,368.436655
+663.222313,368.436655
+631.420426,368.436655
+663.222313,368.436655
+1
+####Gly: 1
+1
+2
+631.420426,368.436655
+663.222313,368.436655
+0
+1077923144
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:72
+0.010000
+<Glyphs>
+31.805559
+631.418590,368.426655
+663.224149,368.426655
+631.418590,368.426655
+663.224149,368.426655
+1
+####Gly: 1
+1
+2
+631.418590,368.426655
+663.224149,368.426655
+0
+1077923385
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:73
+0.010000
+<Glyphs>
+31.809341
+631.416699,368.416655
+663.226040,368.416655
+631.416699,368.416655
+663.226040,368.416655
+1
+####Gly: 1
+1
+2
+631.416699,368.416655
+663.226040,368.416655
+0
+1077923632
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+1
+2
+####graph NO:5
+9
+2318.790977
+656.978469,342.854885
+688.787810,343.574885
+179.702810,124.120885
+147.893469,124.840885
+73
+####Group elem NO:1
+0.010000
+<Glyphs>
+31.809341
+656.978469,342.854885
+688.787810,342.854885
+688.787810,342.854885
+656.978469,342.854885
+1
+####Gly: 1
+1
+2
+688.787810,342.854885
+656.978469,342.854885
+0
+1077923632
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:2
+0.010000
+<Glyphs>
+31.805559
+656.980360,342.864885
+688.785919,342.864885
+688.785919,342.864885
+656.980360,342.864885
+1
+####Gly: 1
+1
+2
+688.785919,342.864885
+656.980360,342.864885
+0
+1077923385
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:3
+0.010000
+<Glyphs>
+31.801887
+656.982196,342.874885
+688.784083,342.874885
+688.784083,342.874885
+656.982196,342.874885
+1
+####Gly: 1
+1
+2
+688.784083,342.874885
+656.982196,342.874885
+0
+1077923144
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:4
+0.010000
+<Glyphs>
+31.798325
+656.983977,342.884885
+688.782302,342.884885
+688.782302,342.884885
+656.983977,342.884885
+1
+####Gly: 1
+1
+2
+688.782302,342.884885
+656.983977,342.884885
+0
+1077922911
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:5
+0.010000
+<Glyphs>
+31.794872
+656.985703,342.894885
+688.780575,342.894885
+688.780575,342.894885
+656.985703,342.894885
+1
+####Gly: 1
+1
+2
+688.780575,342.894885
+656.985703,342.894885
+0
+1077922684
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:6
+0.010000
+<Glyphs>
+31.791528
+656.987375,342.904885
+688.778904,342.904885
+688.778904,342.904885
+656.987375,342.904885
+1
+####Gly: 1
+1
+2
+688.778904,342.904885
+656.987375,342.904885
+0
+1077922465
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:7
+0.010000
+<Glyphs>
+31.788294
+656.988992,342.914885
+688.777286,342.914885
+688.777286,342.914885
+656.988992,342.914885
+1
+####Gly: 1
+1
+2
+688.777286,342.914885
+656.988992,342.914885
+0
+1077922253
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:8
+0.010000
+<Glyphs>
+31.785168
+656.990555,342.924885
+688.775723,342.924885
+688.775723,342.924885
+656.990555,342.924885
+1
+####Gly: 1
+1
+2
+688.775723,342.924885
+656.990555,342.924885
+0
+1077922048
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:9
+0.010000
+<Glyphs>
+31.782151
+656.992064,342.934885
+688.774215,342.934885
+688.774215,342.934885
+656.992064,342.934885
+1
+####Gly: 1
+1
+2
+688.774215,342.934885
+656.992064,342.934885
+0
+1077921851
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:10
+0.010000
+<Glyphs>
+31.779242
+656.993519,342.944885
+688.772760,342.944885
+688.772760,342.944885
+656.993519,342.944885
+1
+####Gly: 1
+1
+2
+688.772760,342.944885
+656.993519,342.944885
+0
+1077921660
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:11
+0.010000
+<Glyphs>
+31.776440
+656.994919,342.954885
+688.771359,342.954885
+688.771359,342.954885
+656.994919,342.954885
+1
+####Gly: 1
+1
+2
+688.771359,342.954885
+656.994919,342.954885
+0
+1077921476
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:12
+0.010000
+<Glyphs>
+31.773747
+656.996266,342.964885
+688.770013,342.964885
+688.770013,342.964885
+656.996266,342.964885
+1
+####Gly: 1
+1
+2
+688.770013,342.964885
+656.996266,342.964885
+0
+1077921300
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:13
+0.010000
+<Glyphs>
+31.771160
+656.997559,342.974885
+688.768720,342.974885
+688.768720,342.974885
+656.997559,342.974885
+1
+####Gly: 1
+1
+2
+688.768720,342.974885
+656.997559,342.974885
+0
+1077921130
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:14
+0.010000
+<Glyphs>
+31.768681
+656.998799,342.984885
+688.767480,342.984885
+688.767480,342.984885
+656.998799,342.984885
+1
+####Gly: 1
+1
+2
+688.767480,342.984885
+656.998799,342.984885
+0
+1077920968
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:15
+0.010000
+<Glyphs>
+31.766309
+656.999985,342.994885
+688.766294,342.994885
+688.766294,342.994885
+656.999985,342.994885
+1
+####Gly: 1
+1
+2
+688.766294,342.994885
+656.999985,342.994885
+0
+1077920812
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:16
+0.010000
+<Glyphs>
+31.764044
+657.001117,343.004885
+688.765161,343.004885
+688.765161,343.004885
+657.001117,343.004885
+1
+####Gly: 1
+1
+2
+688.765161,343.004885
+657.001117,343.004885
+0
+1077920664
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:17
+0.010000
+<Glyphs>
+31.761886
+657.002197,343.014885
+688.764082,343.014885
+688.764082,343.014885
+657.002197,343.014885
+1
+####Gly: 1
+1
+2
+688.764082,343.014885
+657.002197,343.014885
+0
+1077920522
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:18
+0.010000
+<Glyphs>
+31.759833
+657.003223,343.024885
+688.763056,343.024885
+688.763056,343.024885
+657.003223,343.024885
+1
+####Gly: 1
+1
+2
+688.763056,343.024885
+657.003223,343.024885
+0
+1077920388
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:19
+0.010000
+<Glyphs>
+31.757888
+657.004196,343.034885
+688.762083,343.034885
+688.762083,343.034885
+657.004196,343.034885
+1
+####Gly: 1
+1
+2
+688.762083,343.034885
+657.004196,343.034885
+0
+1077920260
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:20
+0.010000
+<Glyphs>
+31.756048
+657.005115,343.044885
+688.761163,343.044885
+688.761163,343.044885
+657.005115,343.044885
+1
+####Gly: 1
+1
+2
+688.761163,343.044885
+657.005115,343.044885
+0
+1077920140
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:21
+0.010000
+<Glyphs>
+31.754314
+657.005982,343.054885
+688.760296,343.054885
+688.760296,343.054885
+657.005982,343.054885
+1
+####Gly: 1
+1
+2
+688.760296,343.054885
+657.005982,343.054885
+0
+1077920026
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:22
+0.010000
+<Glyphs>
+31.752686
+657.006796,343.064885
+688.759482,343.064885
+688.759482,343.064885
+657.006796,343.064885
+1
+####Gly: 1
+1
+2
+688.759482,343.064885
+657.006796,343.064885
+0
+1077919920
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:23
+0.010000
+<Glyphs>
+31.751164
+657.007558,343.074885
+688.758721,343.074885
+688.758721,343.074885
+657.007558,343.074885
+1
+####Gly: 1
+1
+2
+688.758721,343.074885
+657.007558,343.074885
+0
+1077919820
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:24
+0.010000
+<Glyphs>
+31.749747
+657.008266,343.084885
+688.758013,343.084885
+688.758013,343.084885
+657.008266,343.084885
+1
+####Gly: 1
+1
+2
+688.758013,343.084885
+657.008266,343.084885
+0
+1077919727
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:25
+0.010000
+<Glyphs>
+31.748435
+657.008922,343.094885
+688.757357,343.094885
+688.757357,343.094885
+657.008922,343.094885
+1
+####Gly: 1
+1
+2
+688.757357,343.094885
+657.008922,343.094885
+0
+1077919641
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:26
+0.010000
+<Glyphs>
+31.747229
+657.009525,343.104885
+688.756754,343.104885
+688.756754,343.104885
+657.009525,343.104885
+1
+####Gly: 1
+1
+2
+688.756754,343.104885
+657.009525,343.104885
+0
+1077919562
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:27
+0.010000
+<Glyphs>
+31.746128
+657.010075,343.114885
+688.756204,343.114885
+688.756204,343.114885
+657.010075,343.114885
+1
+####Gly: 1
+1
+2
+688.756204,343.114885
+657.010075,343.114885
+0
+1077919490
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:28
+0.010000
+<Glyphs>
+31.745133
+657.010573,343.124885
+688.755706,343.124885
+688.755706,343.124885
+657.010573,343.124885
+1
+####Gly: 1
+1
+2
+688.755706,343.124885
+657.010573,343.124885
+0
+1077919425
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:29
+0.010000
+<Glyphs>
+31.744242
+657.011018,343.134885
+688.755260,343.134885
+688.755260,343.134885
+657.011018,343.134885
+1
+####Gly: 1
+1
+2
+688.755260,343.134885
+657.011018,343.134885
+0
+1077919366
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:30
+0.010000
+<Glyphs>
+31.743456
+657.011411,343.144885
+688.754867,343.144885
+688.754867,343.144885
+657.011411,343.144885
+1
+####Gly: 1
+1
+2
+688.754867,343.144885
+657.011411,343.144885
+0
+1077919315
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:31
+0.010000
+<Glyphs>
+31.742775
+657.011752,343.154885
+688.754527,343.154885
+688.754527,343.154885
+657.011752,343.154885
+1
+####Gly: 1
+1
+2
+688.754527,343.154885
+657.011752,343.154885
+0
+1077919270
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:32
+0.010000
+<Glyphs>
+31.742199
+657.012040,343.164885
+688.754239,343.164885
+688.754239,343.164885
+657.012040,343.164885
+1
+####Gly: 1
+1
+2
+688.754239,343.164885
+657.012040,343.164885
+0
+1077919232
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:33
+0.010000
+<Glyphs>
+31.741728
+657.012275,343.174885
+688.754003,343.174885
+688.754003,343.174885
+657.012275,343.174885
+1
+####Gly: 1
+1
+2
+688.754003,343.174885
+657.012275,343.174885
+0
+1077919201
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:34
+0.010000
+<Glyphs>
+31.741361
+657.012459,343.184885
+688.753820,343.184885
+688.753820,343.184885
+657.012459,343.184885
+1
+####Gly: 1
+1
+2
+688.753820,343.184885
+657.012459,343.184885
+0
+1077919177
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:35
+0.010000
+<Glyphs>
+31.741100
+657.012589,343.194885
+688.753689,343.194885
+688.753689,343.194885
+657.012589,343.194885
+1
+####Gly: 1
+1
+2
+688.753689,343.194885
+657.012589,343.194885
+0
+1077919160
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:36
+0.010000
+<Glyphs>
+31.740943
+657.012668,343.204885
+688.753611,343.204885
+688.753611,343.204885
+657.012668,343.204885
+1
+####Gly: 1
+1
+2
+688.753611,343.204885
+657.012668,343.204885
+0
+1077919150
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:37
+0.010000
+<Glyphs>
+31.740890
+657.012694,343.214885
+688.753585,343.214885
+688.753585,343.214885
+657.012694,343.214885
+1
+####Gly: 1
+1
+2
+688.753585,343.214885
+657.012694,343.214885
+0
+1077919146
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:38
+0.010000
+<Glyphs>
+31.740943
+657.012668,343.224885
+688.753611,343.224885
+688.753611,343.224885
+657.012668,343.224885
+1
+####Gly: 1
+1
+2
+688.753611,343.224885
+657.012668,343.224885
+0
+1077919150
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:39
+0.010000
+<Glyphs>
+31.741100
+657.012589,343.234885
+688.753689,343.234885
+688.753689,343.234885
+657.012589,343.234885
+1
+####Gly: 1
+1
+2
+688.753689,343.234885
+657.012589,343.234885
+0
+1077919160
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:40
+0.010000
+<Glyphs>
+31.741361
+657.012459,343.244885
+688.753820,343.244885
+688.753820,343.244885
+657.012459,343.244885
+1
+####Gly: 1
+1
+2
+688.753820,343.244885
+657.012459,343.244885
+0
+1077919177
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:41
+0.010000
+<Glyphs>
+31.741728
+657.012275,343.254885
+688.754003,343.254885
+688.754003,343.254885
+657.012275,343.254885
+1
+####Gly: 1
+1
+2
+688.754003,343.254885
+657.012275,343.254885
+0
+1077919201
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:42
+0.010000
+<Glyphs>
+31.742199
+657.012040,343.264885
+688.754239,343.264885
+688.754239,343.264885
+657.012040,343.264885
+1
+####Gly: 1
+1
+2
+688.754239,343.264885
+657.012040,343.264885
+0
+1077919232
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:43
+0.010000
+<Glyphs>
+31.742775
+657.011752,343.274885
+688.754527,343.274885
+688.754527,343.274885
+657.011752,343.274885
+1
+####Gly: 1
+1
+2
+688.754527,343.274885
+657.011752,343.274885
+0
+1077919270
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:44
+0.010000
+<Glyphs>
+31.743456
+657.011411,343.284885
+688.754867,343.284885
+688.754867,343.284885
+657.011411,343.284885
+1
+####Gly: 1
+1
+2
+688.754867,343.284885
+657.011411,343.284885
+0
+1077919315
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:45
+0.010000
+<Glyphs>
+31.744242
+657.011018,343.294885
+688.755260,343.294885
+688.755260,343.294885
+657.011018,343.294885
+1
+####Gly: 1
+1
+2
+688.755260,343.294885
+657.011018,343.294885
+0
+1077919366
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:46
+0.010000
+<Glyphs>
+31.745133
+657.010573,343.304885
+688.755706,343.304885
+688.755706,343.304885
+657.010573,343.304885
+1
+####Gly: 1
+1
+2
+688.755706,343.304885
+657.010573,343.304885
+0
+1077919425
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:47
+0.010000
+<Glyphs>
+31.746128
+657.010075,343.314885
+688.756204,343.314885
+688.756204,343.314885
+657.010075,343.314885
+1
+####Gly: 1
+1
+2
+688.756204,343.314885
+657.010075,343.314885
+0
+1077919490
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:48
+0.010000
+<Glyphs>
+31.747229
+657.009525,343.324885
+688.756754,343.324885
+688.756754,343.324885
+657.009525,343.324885
+1
+####Gly: 1
+1
+2
+688.756754,343.324885
+657.009525,343.324885
+0
+1077919562
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:49
+0.010000
+<Glyphs>
+31.748435
+657.008922,343.334885
+688.757357,343.334885
+688.757357,343.334885
+657.008922,343.334885
+1
+####Gly: 1
+1
+2
+688.757357,343.334885
+657.008922,343.334885
+0
+1077919641
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:50
+0.010000
+<Glyphs>
+31.749747
+657.008266,343.344885
+688.758013,343.344885
+688.758013,343.344885
+657.008266,343.344885
+1
+####Gly: 1
+1
+2
+688.758013,343.344885
+657.008266,343.344885
+0
+1077919727
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:51
+0.010000
+<Glyphs>
+31.751164
+657.007558,343.354885
+688.758721,343.354885
+688.758721,343.354885
+657.007558,343.354885
+1
+####Gly: 1
+1
+2
+688.758721,343.354885
+657.007558,343.354885
+0
+1077919820
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:52
+0.010000
+<Glyphs>
+31.752686
+657.006796,343.364885
+688.759482,343.364885
+688.759482,343.364885
+657.006796,343.364885
+1
+####Gly: 1
+1
+2
+688.759482,343.364885
+657.006796,343.364885
+0
+1077919920
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:53
+0.010000
+<Glyphs>
+31.754314
+657.005982,343.374885
+688.760296,343.374885
+688.760296,343.374885
+657.005982,343.374885
+1
+####Gly: 1
+1
+2
+688.760296,343.374885
+657.005982,343.374885
+0
+1077920026
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:54
+0.010000
+<Glyphs>
+31.756048
+657.005115,343.384885
+688.761163,343.384885
+688.761163,343.384885
+657.005115,343.384885
+1
+####Gly: 1
+1
+2
+688.761163,343.384885
+657.005115,343.384885
+0
+1077920140
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:55
+0.010000
+<Glyphs>
+31.757888
+657.004196,343.394885
+688.762083,343.394885
+688.762083,343.394885
+657.004196,343.394885
+1
+####Gly: 1
+1
+2
+688.762083,343.394885
+657.004196,343.394885
+0
+1077920260
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:56
+0.010000
+<Glyphs>
+31.759833
+657.003223,343.404885
+688.763056,343.404885
+688.763056,343.404885
+657.003223,343.404885
+1
+####Gly: 1
+1
+2
+688.763056,343.404885
+657.003223,343.404885
+0
+1077920388
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:57
+0.010000
+<Glyphs>
+31.761886
+657.002197,343.414885
+688.764082,343.414885
+688.764082,343.414885
+657.002197,343.414885
+1
+####Gly: 1
+1
+2
+688.764082,343.414885
+657.002197,343.414885
+0
+1077920522
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:58
+0.010000
+<Glyphs>
+31.764044
+657.001117,343.424885
+688.765161,343.424885
+688.765161,343.424885
+657.001117,343.424885
+1
+####Gly: 1
+1
+2
+688.765161,343.424885
+657.001117,343.424885
+0
+1077920664
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:59
+0.010000
+<Glyphs>
+31.766309
+656.999985,343.434885
+688.766294,343.434885
+688.766294,343.434885
+656.999985,343.434885
+1
+####Gly: 1
+1
+2
+688.766294,343.434885
+656.999985,343.434885
+0
+1077920812
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:60
+0.010000
+<Glyphs>
+31.768681
+656.998799,343.444885
+688.767480,343.444885
+688.767480,343.444885
+656.998799,343.444885
+1
+####Gly: 1
+1
+2
+688.767480,343.444885
+656.998799,343.444885
+0
+1077920968
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:61
+0.010000
+<Glyphs>
+31.771160
+656.997559,343.454885
+688.768720,343.454885
+688.768720,343.454885
+656.997559,343.454885
+1
+####Gly: 1
+1
+2
+688.768720,343.454885
+656.997559,343.454885
+0
+1077921130
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:62
+0.010000
+<Glyphs>
+31.773747
+656.996266,343.464885
+688.770013,343.464885
+688.770013,343.464885
+656.996266,343.464885
+1
+####Gly: 1
+1
+2
+688.770013,343.464885
+656.996266,343.464885
+0
+1077921300
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:63
+0.010000
+<Glyphs>
+31.776440
+656.994919,343.474885
+688.771359,343.474885
+688.771359,343.474885
+656.994919,343.474885
+1
+####Gly: 1
+1
+2
+688.771359,343.474885
+656.994919,343.474885
+0
+1077921476
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:64
+0.010000
+<Glyphs>
+31.779242
+656.993519,343.484885
+688.772760,343.484885
+688.772760,343.484885
+656.993519,343.484885
+1
+####Gly: 1
+1
+2
+688.772760,343.484885
+656.993519,343.484885
+0
+1077921660
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:65
+0.010000
+<Glyphs>
+31.782151
+656.992064,343.494885
+688.774215,343.494885
+688.774215,343.494885
+656.992064,343.494885
+1
+####Gly: 1
+1
+2
+688.774215,343.494885
+656.992064,343.494885
+0
+1077921851
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:66
+0.010000
+<Glyphs>
+31.785168
+656.990555,343.504885
+688.775723,343.504885
+688.775723,343.504885
+656.990555,343.504885
+1
+####Gly: 1
+1
+2
+688.775723,343.504885
+656.990555,343.504885
+0
+1077922048
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:67
+0.010000
+<Glyphs>
+31.788294
+656.988992,343.514885
+688.777286,343.514885
+688.777286,343.514885
+656.988992,343.514885
+1
+####Gly: 1
+1
+2
+688.777286,343.514885
+656.988992,343.514885
+0
+1077922253
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:68
+0.010000
+<Glyphs>
+31.791528
+656.987375,343.524885
+688.778904,343.524885
+688.778904,343.524885
+656.987375,343.524885
+1
+####Gly: 1
+1
+2
+688.778904,343.524885
+656.987375,343.524885
+0
+1077922465
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:69
+0.010000
+<Glyphs>
+31.794872
+656.985703,343.534885
+688.780575,343.534885
+688.780575,343.534885
+656.985703,343.534885
+1
+####Gly: 1
+1
+2
+688.780575,343.534885
+656.985703,343.534885
+0
+1077922684
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:70
+0.010000
+<Glyphs>
+31.798325
+656.983977,343.544885
+688.782302,343.544885
+688.782302,343.544885
+656.983977,343.544885
+1
+####Gly: 1
+1
+2
+688.782302,343.544885
+656.983977,343.544885
+0
+1077922911
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:71
+0.010000
+<Glyphs>
+31.801887
+656.982196,343.554885
+688.784083,343.554885
+688.784083,343.554885
+656.982196,343.554885
+1
+####Gly: 1
+1
+2
+688.784083,343.554885
+656.982196,343.554885
+0
+1077923144
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:72
+0.010000
+<Glyphs>
+31.805559
+656.980360,343.564885
+688.785919,343.564885
+688.785919,343.564885
+656.980360,343.564885
+1
+####Gly: 1
+1
+2
+688.785919,343.564885
+656.980360,343.564885
+0
+1077923385
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:73
+0.010000
+<Glyphs>
+31.809341
+656.978469,343.574885
+688.787810,343.574885
+688.787810,343.574885
+656.978469,343.574885
+1
+####Gly: 1
+1
+2
+688.787810,343.574885
+656.978469,343.574885
+0
+1077923632
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+1
+2
+####graph NO:6
+9
+2451.495489
+634.180485,338.295770
+634.900485,371.900440
+125.095485,153.166440
+125.815485,119.561770
+73
+####Group elem NO:1
+0.010000
+<Glyphs>
+33.604671
+634.180485,338.295770
+634.180485,371.900440
+634.180485,371.900440
+634.180485,338.295770
+1
+####Gly: 1
+1
+2
+634.180485,371.900440
+634.180485,338.295770
+0
+1077988709
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:2
+0.010000
+<Glyphs>
+33.602779
+634.190485,338.295770
+634.190485,371.898549
+634.190485,371.898549
+634.190485,338.295770
+1
+####Gly: 1
+1
+2
+634.190485,371.898549
+634.190485,338.295770
+0
+1077988647
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:3
+0.010000
+<Glyphs>
+33.600943
+634.200485,338.295770
+634.200485,371.896713
+634.200485,371.896713
+634.200485,338.295770
+1
+####Gly: 1
+1
+2
+634.200485,371.896713
+634.200485,338.295770
+0
+1077988587
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:4
+0.010000
+<Glyphs>
+33.599162
+634.210485,338.295770
+634.210485,371.894932
+634.210485,371.894932
+634.210485,338.295770
+1
+####Gly: 1
+1
+2
+634.210485,371.894932
+634.210485,338.295770
+0
+1077988529
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:5
+0.010000
+<Glyphs>
+33.597436
+634.220485,338.295770
+634.220485,371.893206
+634.220485,371.893206
+634.220485,338.295770
+1
+####Gly: 1
+1
+2
+634.220485,371.893206
+634.220485,338.295770
+0
+1077988472
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:6
+0.010000
+<Glyphs>
+33.595764
+634.230485,338.295770
+634.230485,371.891534
+634.230485,371.891534
+634.230485,338.295770
+1
+####Gly: 1
+1
+2
+634.230485,371.891534
+634.230485,338.295770
+0
+1077988418
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:7
+0.010000
+<Glyphs>
+33.594147
+634.240485,338.295770
+634.240485,371.889917
+634.240485,371.889917
+634.240485,338.295770
+1
+####Gly: 1
+1
+2
+634.240485,371.889917
+634.240485,338.295770
+0
+1077988365
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:8
+0.010000
+<Glyphs>
+33.592584
+634.250485,338.295770
+634.250485,371.888354
+634.250485,371.888354
+634.250485,338.295770
+1
+####Gly: 1
+1
+2
+634.250485,371.888354
+634.250485,338.295770
+0
+1077988313
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:9
+0.010000
+<Glyphs>
+33.591075
+634.260485,338.295770
+634.260485,371.886845
+634.260485,371.886845
+634.260485,338.295770
+1
+####Gly: 1
+1
+2
+634.260485,371.886845
+634.260485,338.295770
+0
+1077988264
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:10
+0.010000
+<Glyphs>
+33.589621
+634.270485,338.295770
+634.270485,371.885390
+634.270485,371.885390
+634.270485,338.295770
+1
+####Gly: 1
+1
+2
+634.270485,371.885390
+634.270485,338.295770
+0
+1077988216
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:11
+0.010000
+<Glyphs>
+33.588220
+634.280485,338.295770
+634.280485,371.883990
+634.280485,371.883990
+634.280485,338.295770
+1
+####Gly: 1
+1
+2
+634.280485,371.883990
+634.280485,338.295770
+0
+1077988170
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:12
+0.010000
+<Glyphs>
+33.586873
+634.290485,338.295770
+634.290485,371.882643
+634.290485,371.882643
+634.290485,338.295770
+1
+####Gly: 1
+1
+2
+634.290485,371.882643
+634.290485,338.295770
+0
+1077988126
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:13
+0.010000
+<Glyphs>
+33.585580
+634.300485,338.295770
+634.300485,371.881350
+634.300485,371.881350
+634.300485,338.295770
+1
+####Gly: 1
+1
+2
+634.300485,371.881350
+634.300485,338.295770
+0
+1077988084
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:14
+0.010000
+<Glyphs>
+33.584341
+634.310485,338.295770
+634.310485,371.880110
+634.310485,371.880110
+634.310485,338.295770
+1
+####Gly: 1
+1
+2
+634.310485,371.880110
+634.310485,338.295770
+0
+1077988043
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:15
+0.010000
+<Glyphs>
+33.583155
+634.320485,338.295770
+634.320485,371.878924
+634.320485,371.878924
+634.320485,338.295770
+1
+####Gly: 1
+1
+2
+634.320485,371.878924
+634.320485,338.295770
+0
+1077988004
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:16
+0.010000
+<Glyphs>
+33.582022
+634.330485,338.295770
+634.330485,371.877792
+634.330485,371.877792
+634.330485,338.295770
+1
+####Gly: 1
+1
+2
+634.330485,371.877792
+634.330485,338.295770
+0
+1077987967
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:17
+0.010000
+<Glyphs>
+33.580943
+634.340485,338.295770
+634.340485,371.876712
+634.340485,371.876712
+634.340485,338.295770
+1
+####Gly: 1
+1
+2
+634.340485,371.876712
+634.340485,338.295770
+0
+1077987932
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:18
+0.010000
+<Glyphs>
+33.579917
+634.350485,338.295770
+634.350485,371.875686
+634.350485,371.875686
+634.350485,338.295770
+1
+####Gly: 1
+1
+2
+634.350485,371.875686
+634.350485,338.295770
+0
+1077987898
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:19
+0.010000
+<Glyphs>
+33.578944
+634.360485,338.295770
+634.360485,371.874713
+634.360485,371.874713
+634.360485,338.295770
+1
+####Gly: 1
+1
+2
+634.360485,371.874713
+634.360485,338.295770
+0
+1077987866
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:20
+0.010000
+<Glyphs>
+33.578024
+634.370485,338.295770
+634.370485,371.873794
+634.370485,371.873794
+634.370485,338.295770
+1
+####Gly: 1
+1
+2
+634.370485,371.873794
+634.370485,338.295770
+0
+1077987836
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:21
+0.010000
+<Glyphs>
+33.577157
+634.380485,338.295770
+634.380485,371.872927
+634.380485,371.872927
+634.380485,338.295770
+1
+####Gly: 1
+1
+2
+634.380485,371.872927
+634.380485,338.295770
+0
+1077987808
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:22
+0.010000
+<Glyphs>
+33.576343
+634.390485,338.295770
+634.390485,371.872113
+634.390485,371.872113
+634.390485,338.295770
+1
+####Gly: 1
+1
+2
+634.390485,371.872113
+634.390485,338.295770
+0
+1077987781
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:23
+0.010000
+<Glyphs>
+33.575582
+634.400485,338.295770
+634.400485,371.871351
+634.400485,371.871351
+634.400485,338.295770
+1
+####Gly: 1
+1
+2
+634.400485,371.871351
+634.400485,338.295770
+0
+1077987756
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:24
+0.010000
+<Glyphs>
+33.574873
+634.410485,338.295770
+634.410485,371.870643
+634.410485,371.870643
+634.410485,338.295770
+1
+####Gly: 1
+1
+2
+634.410485,371.870643
+634.410485,338.295770
+0
+1077987733
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:25
+0.010000
+<Glyphs>
+33.574218
+634.420485,338.295770
+634.420485,371.869987
+634.420485,371.869987
+634.420485,338.295770
+1
+####Gly: 1
+1
+2
+634.420485,371.869987
+634.420485,338.295770
+0
+1077987711
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:26
+0.010000
+<Glyphs>
+33.573615
+634.430485,338.295770
+634.430485,371.869384
+634.430485,371.869384
+634.430485,338.295770
+1
+####Gly: 1
+1
+2
+634.430485,371.869384
+634.430485,338.295770
+0
+1077987692
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:27
+0.010000
+<Glyphs>
+33.573064
+634.440485,338.295770
+634.440485,371.868834
+634.440485,371.868834
+634.440485,338.295770
+1
+####Gly: 1
+1
+2
+634.440485,371.868834
+634.440485,338.295770
+0
+1077987674
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:28
+0.010000
+<Glyphs>
+33.572566
+634.450485,338.295770
+634.450485,371.868336
+634.450485,371.868336
+634.450485,338.295770
+1
+####Gly: 1
+1
+2
+634.450485,371.868336
+634.450485,338.295770
+0
+1077987657
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:29
+0.010000
+<Glyphs>
+33.572121
+634.460485,338.295770
+634.460485,371.867891
+634.460485,371.867891
+634.460485,338.295770
+1
+####Gly: 1
+1
+2
+634.460485,371.867891
+634.460485,338.295770
+0
+1077987643
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:30
+0.010000
+<Glyphs>
+33.571728
+634.470485,338.295770
+634.470485,371.867498
+634.470485,371.867498
+634.470485,338.295770
+1
+####Gly: 1
+1
+2
+634.470485,371.867498
+634.470485,338.295770
+0
+1077987630
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:31
+0.010000
+<Glyphs>
+33.571388
+634.480485,338.295770
+634.480485,371.867157
+634.480485,371.867157
+634.480485,338.295770
+1
+####Gly: 1
+1
+2
+634.480485,371.867157
+634.480485,338.295770
+0
+1077987619
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:32
+0.010000
+<Glyphs>
+33.571100
+634.490485,338.295770
+634.490485,371.866869
+634.490485,371.866869
+634.490485,338.295770
+1
+####Gly: 1
+1
+2
+634.490485,371.866869
+634.490485,338.295770
+0
+1077987609
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:33
+0.010000
+<Glyphs>
+33.570864
+634.500485,338.295770
+634.500485,371.866634
+634.500485,371.866634
+634.500485,338.295770
+1
+####Gly: 1
+1
+2
+634.500485,371.866634
+634.500485,338.295770
+0
+1077987602
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:34
+0.010000
+<Glyphs>
+33.570681
+634.510485,338.295770
+634.510485,371.866450
+634.510485,371.866450
+634.510485,338.295770
+1
+####Gly: 1
+1
+2
+634.510485,371.866450
+634.510485,338.295770
+0
+1077987596
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:35
+0.010000
+<Glyphs>
+33.570550
+634.520485,338.295770
+634.520485,371.866320
+634.520485,371.866320
+634.520485,338.295770
+1
+####Gly: 1
+1
+2
+634.520485,371.866320
+634.520485,338.295770
+0
+1077987591
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:36
+0.010000
+<Glyphs>
+33.570471
+634.530485,338.295770
+634.530485,371.866241
+634.530485,371.866241
+634.530485,338.295770
+1
+####Gly: 1
+1
+2
+634.530485,371.866241
+634.530485,338.295770
+0
+1077987589
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:37
+0.010000
+<Glyphs>
+33.570445
+634.540485,338.295770
+634.540485,371.866215
+634.540485,371.866215
+634.540485,338.295770
+1
+####Gly: 1
+1
+2
+634.540485,371.866215
+634.540485,338.295770
+0
+1077987588
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:38
+0.010000
+<Glyphs>
+33.570471
+634.550485,338.295770
+634.550485,371.866241
+634.550485,371.866241
+634.550485,338.295770
+1
+####Gly: 1
+1
+2
+634.550485,371.866241
+634.550485,338.295770
+0
+1077987589
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:39
+0.010000
+<Glyphs>
+33.570550
+634.560485,338.295770
+634.560485,371.866320
+634.560485,371.866320
+634.560485,338.295770
+1
+####Gly: 1
+1
+2
+634.560485,371.866320
+634.560485,338.295770
+0
+1077987591
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:40
+0.010000
+<Glyphs>
+33.570681
+634.570485,338.295770
+634.570485,371.866450
+634.570485,371.866450
+634.570485,338.295770
+1
+####Gly: 1
+1
+2
+634.570485,371.866450
+634.570485,338.295770
+0
+1077987596
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:41
+0.010000
+<Glyphs>
+33.570864
+634.580485,338.295770
+634.580485,371.866634
+634.580485,371.866634
+634.580485,338.295770
+1
+####Gly: 1
+1
+2
+634.580485,371.866634
+634.580485,338.295770
+0
+1077987602
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:42
+0.010000
+<Glyphs>
+33.571100
+634.590485,338.295770
+634.590485,371.866869
+634.590485,371.866869
+634.590485,338.295770
+1
+####Gly: 1
+1
+2
+634.590485,371.866869
+634.590485,338.295770
+0
+1077987609
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:43
+0.010000
+<Glyphs>
+33.571388
+634.600485,338.295770
+634.600485,371.867157
+634.600485,371.867157
+634.600485,338.295770
+1
+####Gly: 1
+1
+2
+634.600485,371.867157
+634.600485,338.295770
+0
+1077987619
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:44
+0.010000
+<Glyphs>
+33.571728
+634.610485,338.295770
+634.610485,371.867498
+634.610485,371.867498
+634.610485,338.295770
+1
+####Gly: 1
+1
+2
+634.610485,371.867498
+634.610485,338.295770
+0
+1077987630
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:45
+0.010000
+<Glyphs>
+33.572121
+634.620485,338.295770
+634.620485,371.867891
+634.620485,371.867891
+634.620485,338.295770
+1
+####Gly: 1
+1
+2
+634.620485,371.867891
+634.620485,338.295770
+0
+1077987643
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:46
+0.010000
+<Glyphs>
+33.572566
+634.630485,338.295770
+634.630485,371.868336
+634.630485,371.868336
+634.630485,338.295770
+1
+####Gly: 1
+1
+2
+634.630485,371.868336
+634.630485,338.295770
+0
+1077987657
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:47
+0.010000
+<Glyphs>
+33.573064
+634.640485,338.295770
+634.640485,371.868834
+634.640485,371.868834
+634.640485,338.295770
+1
+####Gly: 1
+1
+2
+634.640485,371.868834
+634.640485,338.295770
+0
+1077987674
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:48
+0.010000
+<Glyphs>
+33.573615
+634.650485,338.295770
+634.650485,371.869384
+634.650485,371.869384
+634.650485,338.295770
+1
+####Gly: 1
+1
+2
+634.650485,371.869384
+634.650485,338.295770
+0
+1077987692
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:49
+0.010000
+<Glyphs>
+33.574218
+634.660485,338.295770
+634.660485,371.869987
+634.660485,371.869987
+634.660485,338.295770
+1
+####Gly: 1
+1
+2
+634.660485,371.869987
+634.660485,338.295770
+0
+1077987711
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:50
+0.010000
+<Glyphs>
+33.574873
+634.670485,338.295770
+634.670485,371.870643
+634.670485,371.870643
+634.670485,338.295770
+1
+####Gly: 1
+1
+2
+634.670485,371.870643
+634.670485,338.295770
+0
+1077987733
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:51
+0.010000
+<Glyphs>
+33.575582
+634.680485,338.295770
+634.680485,371.871351
+634.680485,371.871351
+634.680485,338.295770
+1
+####Gly: 1
+1
+2
+634.680485,371.871351
+634.680485,338.295770
+0
+1077987756
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:52
+0.010000
+<Glyphs>
+33.576343
+634.690485,338.295770
+634.690485,371.872113
+634.690485,371.872113
+634.690485,338.295770
+1
+####Gly: 1
+1
+2
+634.690485,371.872113
+634.690485,338.295770
+0
+1077987781
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:53
+0.010000
+<Glyphs>
+33.577157
+634.700485,338.295770
+634.700485,371.872927
+634.700485,371.872927
+634.700485,338.295770
+1
+####Gly: 1
+1
+2
+634.700485,371.872927
+634.700485,338.295770
+0
+1077987808
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:54
+0.010000
+<Glyphs>
+33.578024
+634.710485,338.295770
+634.710485,371.873794
+634.710485,371.873794
+634.710485,338.295770
+1
+####Gly: 1
+1
+2
+634.710485,371.873794
+634.710485,338.295770
+0
+1077987836
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:55
+0.010000
+<Glyphs>
+33.578944
+634.720485,338.295770
+634.720485,371.874713
+634.720485,371.874713
+634.720485,338.295770
+1
+####Gly: 1
+1
+2
+634.720485,371.874713
+634.720485,338.295770
+0
+1077987866
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:56
+0.010000
+<Glyphs>
+33.579917
+634.730485,338.295770
+634.730485,371.875686
+634.730485,371.875686
+634.730485,338.295770
+1
+####Gly: 1
+1
+2
+634.730485,371.875686
+634.730485,338.295770
+0
+1077987898
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:57
+0.010000
+<Glyphs>
+33.580943
+634.740485,338.295770
+634.740485,371.876712
+634.740485,371.876712
+634.740485,338.295770
+1
+####Gly: 1
+1
+2
+634.740485,371.876712
+634.740485,338.295770
+0
+1077987932
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:58
+0.010000
+<Glyphs>
+33.582022
+634.750485,338.295770
+634.750485,371.877792
+634.750485,371.877792
+634.750485,338.295770
+1
+####Gly: 1
+1
+2
+634.750485,371.877792
+634.750485,338.295770
+0
+1077987967
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:59
+0.010000
+<Glyphs>
+33.583155
+634.760485,338.295770
+634.760485,371.878924
+634.760485,371.878924
+634.760485,338.295770
+1
+####Gly: 1
+1
+2
+634.760485,371.878924
+634.760485,338.295770
+0
+1077988004
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:60
+0.010000
+<Glyphs>
+33.584341
+634.770485,338.295770
+634.770485,371.880110
+634.770485,371.880110
+634.770485,338.295770
+1
+####Gly: 1
+1
+2
+634.770485,371.880110
+634.770485,338.295770
+0
+1077988043
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:61
+0.010000
+<Glyphs>
+33.585580
+634.780485,338.295770
+634.780485,371.881350
+634.780485,371.881350
+634.780485,338.295770
+1
+####Gly: 1
+1
+2
+634.780485,371.881350
+634.780485,338.295770
+0
+1077988084
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:62
+0.010000
+<Glyphs>
+33.586873
+634.790485,338.295770
+634.790485,371.882643
+634.790485,371.882643
+634.790485,338.295770
+1
+####Gly: 1
+1
+2
+634.790485,371.882643
+634.790485,338.295770
+0
+1077988126
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:63
+0.010000
+<Glyphs>
+33.588220
+634.800485,338.295770
+634.800485,371.883990
+634.800485,371.883990
+634.800485,338.295770
+1
+####Gly: 1
+1
+2
+634.800485,371.883990
+634.800485,338.295770
+0
+1077988170
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:64
+0.010000
+<Glyphs>
+33.589621
+634.810485,338.295770
+634.810485,371.885390
+634.810485,371.885390
+634.810485,338.295770
+1
+####Gly: 1
+1
+2
+634.810485,371.885390
+634.810485,338.295770
+0
+1077988216
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:65
+0.010000
+<Glyphs>
+33.591075
+634.820485,338.295770
+634.820485,371.886845
+634.820485,371.886845
+634.820485,338.295770
+1
+####Gly: 1
+1
+2
+634.820485,371.886845
+634.820485,338.295770
+0
+1077988264
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:66
+0.010000
+<Glyphs>
+33.592584
+634.830485,338.295770
+634.830485,371.888354
+634.830485,371.888354
+634.830485,338.295770
+1
+####Gly: 1
+1
+2
+634.830485,371.888354
+634.830485,338.295770
+0
+1077988313
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:67
+0.010000
+<Glyphs>
+33.594147
+634.840485,338.295770
+634.840485,371.889917
+634.840485,371.889917
+634.840485,338.295770
+1
+####Gly: 1
+1
+2
+634.840485,371.889917
+634.840485,338.295770
+0
+1077988365
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:68
+0.010000
+<Glyphs>
+33.595764
+634.850485,338.295770
+634.850485,371.891534
+634.850485,371.891534
+634.850485,338.295770
+1
+####Gly: 1
+1
+2
+634.850485,371.891534
+634.850485,338.295770
+0
+1077988418
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:69
+0.010000
+<Glyphs>
+33.597436
+634.860485,338.295770
+634.860485,371.893206
+634.860485,371.893206
+634.860485,338.295770
+1
+####Gly: 1
+1
+2
+634.860485,371.893206
+634.860485,338.295770
+0
+1077988472
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:70
+0.010000
+<Glyphs>
+33.599162
+634.870485,338.295770
+634.870485,371.894932
+634.870485,371.894932
+634.870485,338.295770
+1
+####Gly: 1
+1
+2
+634.870485,371.894932
+634.870485,338.295770
+0
+1077988529
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:71
+0.010000
+<Glyphs>
+33.600943
+634.880485,338.295770
+634.880485,371.896713
+634.880485,371.896713
+634.880485,338.295770
+1
+####Gly: 1
+1
+2
+634.880485,371.896713
+634.880485,338.295770
+0
+1077988587
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:72
+0.010000
+<Glyphs>
+33.602779
+634.890485,338.295770
+634.890485,371.898549
+634.890485,371.898549
+634.890485,338.295770
+1
+####Gly: 1
+1
+2
+634.890485,371.898549
+634.890485,338.295770
+0
+1077988647
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:73
+0.010000
+<Glyphs>
+33.604671
+634.900485,338.295770
+634.900485,371.900440
+634.900485,371.900440
+634.900485,338.295770
+1
+####Gly: 1
+1
+2
+634.900485,371.900440
+634.900485,338.295770
+0
+1077988709
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+1
+2
+####graph NO:7
+9
+2451.495489
+685.304024,340.091099
+686.024024,373.695770
+176.939024,121.357099
+176.219024,154.961770
+73
+####Group elem NO:1
+0.010000
+<Glyphs>
+33.604671
+686.024024,340.091099
+686.024024,373.695770
+686.024024,340.091099
+686.024024,373.695770
+1
+####Gly: 1
+1
+2
+686.024024,340.091099
+686.024024,373.695770
+0
+1077988709
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:2
+0.010000
+<Glyphs>
+33.602779
+686.014024,340.092990
+686.014024,373.695770
+686.014024,340.092990
+686.014024,373.695770
+1
+####Gly: 1
+1
+2
+686.014024,340.092990
+686.014024,373.695770
+0
+1077988647
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:3
+0.010000
+<Glyphs>
+33.600943
+686.004024,340.094826
+686.004024,373.695770
+686.004024,340.094826
+686.004024,373.695770
+1
+####Gly: 1
+1
+2
+686.004024,340.094826
+686.004024,373.695770
+0
+1077988587
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:4
+0.010000
+<Glyphs>
+33.599162
+685.994024,340.096607
+685.994024,373.695770
+685.994024,340.096607
+685.994024,373.695770
+1
+####Gly: 1
+1
+2
+685.994024,340.096607
+685.994024,373.695770
+0
+1077988529
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:5
+0.010000
+<Glyphs>
+33.597436
+685.984024,340.098334
+685.984024,373.695770
+685.984024,340.098334
+685.984024,373.695770
+1
+####Gly: 1
+1
+2
+685.984024,340.098334
+685.984024,373.695770
+0
+1077988472
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:6
+0.010000
+<Glyphs>
+33.595764
+685.974024,340.100005
+685.974024,373.695770
+685.974024,340.100005
+685.974024,373.695770
+1
+####Gly: 1
+1
+2
+685.974024,340.100005
+685.974024,373.695770
+0
+1077988418
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:7
+0.010000
+<Glyphs>
+33.594147
+685.964024,340.101623
+685.964024,373.695770
+685.964024,340.101623
+685.964024,373.695770
+1
+####Gly: 1
+1
+2
+685.964024,340.101623
+685.964024,373.695770
+0
+1077988365
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:8
+0.010000
+<Glyphs>
+33.592584
+685.954024,340.103186
+685.954024,373.695770
+685.954024,340.103186
+685.954024,373.695770
+1
+####Gly: 1
+1
+2
+685.954024,340.103186
+685.954024,373.695770
+0
+1077988313
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:9
+0.010000
+<Glyphs>
+33.591075
+685.944024,340.104694
+685.944024,373.695770
+685.944024,340.104694
+685.944024,373.695770
+1
+####Gly: 1
+1
+2
+685.944024,340.104694
+685.944024,373.695770
+0
+1077988264
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:10
+0.010000
+<Glyphs>
+33.589621
+685.934024,340.106149
+685.934024,373.695770
+685.934024,340.106149
+685.934024,373.695770
+1
+####Gly: 1
+1
+2
+685.934024,340.106149
+685.934024,373.695770
+0
+1077988216
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:11
+0.010000
+<Glyphs>
+33.588220
+685.924024,340.107550
+685.924024,373.695770
+685.924024,340.107550
+685.924024,373.695770
+1
+####Gly: 1
+1
+2
+685.924024,340.107550
+685.924024,373.695770
+0
+1077988170
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:12
+0.010000
+<Glyphs>
+33.586873
+685.914024,340.108896
+685.914024,373.695770
+685.914024,340.108896
+685.914024,373.695770
+1
+####Gly: 1
+1
+2
+685.914024,340.108896
+685.914024,373.695770
+0
+1077988126
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:13
+0.010000
+<Glyphs>
+33.585580
+685.904024,340.110189
+685.904024,373.695770
+685.904024,340.110189
+685.904024,373.695770
+1
+####Gly: 1
+1
+2
+685.904024,340.110189
+685.904024,373.695770
+0
+1077988084
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:14
+0.010000
+<Glyphs>
+33.584341
+685.894024,340.111429
+685.894024,373.695770
+685.894024,340.111429
+685.894024,373.695770
+1
+####Gly: 1
+1
+2
+685.894024,340.111429
+685.894024,373.695770
+0
+1077988043
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:15
+0.010000
+<Glyphs>
+33.583155
+685.884024,340.112615
+685.884024,373.695770
+685.884024,340.112615
+685.884024,373.695770
+1
+####Gly: 1
+1
+2
+685.884024,340.112615
+685.884024,373.695770
+0
+1077988004
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:16
+0.010000
+<Glyphs>
+33.582022
+685.874024,340.113748
+685.874024,373.695770
+685.874024,340.113748
+685.874024,373.695770
+1
+####Gly: 1
+1
+2
+685.874024,340.113748
+685.874024,373.695770
+0
+1077987967
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:17
+0.010000
+<Glyphs>
+33.580943
+685.864024,340.114827
+685.864024,373.695770
+685.864024,340.114827
+685.864024,373.695770
+1
+####Gly: 1
+1
+2
+685.864024,340.114827
+685.864024,373.695770
+0
+1077987932
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:18
+0.010000
+<Glyphs>
+33.579917
+685.854024,340.115853
+685.854024,373.695770
+685.854024,340.115853
+685.854024,373.695770
+1
+####Gly: 1
+1
+2
+685.854024,340.115853
+685.854024,373.695770
+0
+1077987898
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:19
+0.010000
+<Glyphs>
+33.578944
+685.844024,340.116826
+685.844024,373.695770
+685.844024,340.116826
+685.844024,373.695770
+1
+####Gly: 1
+1
+2
+685.844024,340.116826
+685.844024,373.695770
+0
+1077987866
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:20
+0.010000
+<Glyphs>
+33.578024
+685.834024,340.117746
+685.834024,373.695770
+685.834024,340.117746
+685.834024,373.695770
+1
+####Gly: 1
+1
+2
+685.834024,340.117746
+685.834024,373.695770
+0
+1077987836
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:21
+0.010000
+<Glyphs>
+33.577157
+685.824024,340.118613
+685.824024,373.695770
+685.824024,340.118613
+685.824024,373.695770
+1
+####Gly: 1
+1
+2
+685.824024,340.118613
+685.824024,373.695770
+0
+1077987808
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:22
+0.010000
+<Glyphs>
+33.576343
+685.814024,340.119427
+685.814024,373.695770
+685.814024,340.119427
+685.814024,373.695770
+1
+####Gly: 1
+1
+2
+685.814024,340.119427
+685.814024,373.695770
+0
+1077987781
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:23
+0.010000
+<Glyphs>
+33.575582
+685.804024,340.120188
+685.804024,373.695770
+685.804024,340.120188
+685.804024,373.695770
+1
+####Gly: 1
+1
+2
+685.804024,340.120188
+685.804024,373.695770
+0
+1077987756
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:24
+0.010000
+<Glyphs>
+33.574873
+685.794024,340.120896
+685.794024,373.695770
+685.794024,340.120896
+685.794024,373.695770
+1
+####Gly: 1
+1
+2
+685.794024,340.120896
+685.794024,373.695770
+0
+1077987733
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:25
+0.010000
+<Glyphs>
+33.574218
+685.784024,340.121552
+685.784024,373.695770
+685.784024,340.121552
+685.784024,373.695770
+1
+####Gly: 1
+1
+2
+685.784024,340.121552
+685.784024,373.695770
+0
+1077987711
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:26
+0.010000
+<Glyphs>
+33.573615
+685.774024,340.122155
+685.774024,373.695770
+685.774024,340.122155
+685.774024,373.695770
+1
+####Gly: 1
+1
+2
+685.774024,340.122155
+685.774024,373.695770
+0
+1077987692
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:27
+0.010000
+<Glyphs>
+33.573064
+685.764024,340.122706
+685.764024,373.695770
+685.764024,340.122706
+685.764024,373.695770
+1
+####Gly: 1
+1
+2
+685.764024,340.122706
+685.764024,373.695770
+0
+1077987674
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:28
+0.010000
+<Glyphs>
+33.572566
+685.754024,340.123203
+685.754024,373.695770
+685.754024,340.123203
+685.754024,373.695770
+1
+####Gly: 1
+1
+2
+685.754024,340.123203
+685.754024,373.695770
+0
+1077987657
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:29
+0.010000
+<Glyphs>
+33.572121
+685.744024,340.123649
+685.744024,373.695770
+685.744024,340.123649
+685.744024,373.695770
+1
+####Gly: 1
+1
+2
+685.744024,340.123649
+685.744024,373.695770
+0
+1077987643
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:30
+0.010000
+<Glyphs>
+33.571728
+685.734024,340.124042
+685.734024,373.695770
+685.734024,340.124042
+685.734024,373.695770
+1
+####Gly: 1
+1
+2
+685.734024,340.124042
+685.734024,373.695770
+0
+1077987630
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:31
+0.010000
+<Glyphs>
+33.571388
+685.724024,340.124382
+685.724024,373.695770
+685.724024,340.124382
+685.724024,373.695770
+1
+####Gly: 1
+1
+2
+685.724024,340.124382
+685.724024,373.695770
+0
+1077987619
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:32
+0.010000
+<Glyphs>
+33.571100
+685.714024,340.124670
+685.714024,373.695770
+685.714024,340.124670
+685.714024,373.695770
+1
+####Gly: 1
+1
+2
+685.714024,340.124670
+685.714024,373.695770
+0
+1077987609
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:33
+0.010000
+<Glyphs>
+33.570864
+685.704024,340.124906
+685.704024,373.695770
+685.704024,340.124906
+685.704024,373.695770
+1
+####Gly: 1
+1
+2
+685.704024,340.124906
+685.704024,373.695770
+0
+1077987602
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:34
+0.010000
+<Glyphs>
+33.570681
+685.694024,340.125089
+685.694024,373.695770
+685.694024,340.125089
+685.694024,373.695770
+1
+####Gly: 1
+1
+2
+685.694024,340.125089
+685.694024,373.695770
+0
+1077987596
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:35
+0.010000
+<Glyphs>
+33.570550
+685.684024,340.125220
+685.684024,373.695770
+685.684024,340.125220
+685.684024,373.695770
+1
+####Gly: 1
+1
+2
+685.684024,340.125220
+685.684024,373.695770
+0
+1077987591
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:36
+0.010000
+<Glyphs>
+33.570471
+685.674024,340.125298
+685.674024,373.695770
+685.674024,340.125298
+685.674024,373.695770
+1
+####Gly: 1
+1
+2
+685.674024,340.125298
+685.674024,373.695770
+0
+1077987589
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:37
+0.010000
+<Glyphs>
+33.570445
+685.664024,340.125325
+685.664024,373.695770
+685.664024,340.125325
+685.664024,373.695770
+1
+####Gly: 1
+1
+2
+685.664024,340.125325
+685.664024,373.695770
+0
+1077987588
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:38
+0.010000
+<Glyphs>
+33.570471
+685.654024,340.125298
+685.654024,373.695770
+685.654024,340.125298
+685.654024,373.695770
+1
+####Gly: 1
+1
+2
+685.654024,340.125298
+685.654024,373.695770
+0
+1077987589
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:39
+0.010000
+<Glyphs>
+33.570550
+685.644024,340.125220
+685.644024,373.695770
+685.644024,340.125220
+685.644024,373.695770
+1
+####Gly: 1
+1
+2
+685.644024,340.125220
+685.644024,373.695770
+0
+1077987591
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:40
+0.010000
+<Glyphs>
+33.570681
+685.634024,340.125089
+685.634024,373.695770
+685.634024,340.125089
+685.634024,373.695770
+1
+####Gly: 1
+1
+2
+685.634024,340.125089
+685.634024,373.695770
+0
+1077987596
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:41
+0.010000
+<Glyphs>
+33.570864
+685.624024,340.124906
+685.624024,373.695770
+685.624024,340.124906
+685.624024,373.695770
+1
+####Gly: 1
+1
+2
+685.624024,340.124906
+685.624024,373.695770
+0
+1077987602
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:42
+0.010000
+<Glyphs>
+33.571100
+685.614024,340.124670
+685.614024,373.695770
+685.614024,340.124670
+685.614024,373.695770
+1
+####Gly: 1
+1
+2
+685.614024,340.124670
+685.614024,373.695770
+0
+1077987609
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:43
+0.010000
+<Glyphs>
+33.571388
+685.604024,340.124382
+685.604024,373.695770
+685.604024,340.124382
+685.604024,373.695770
+1
+####Gly: 1
+1
+2
+685.604024,340.124382
+685.604024,373.695770
+0
+1077987619
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:44
+0.010000
+<Glyphs>
+33.571728
+685.594024,340.124042
+685.594024,373.695770
+685.594024,340.124042
+685.594024,373.695770
+1
+####Gly: 1
+1
+2
+685.594024,340.124042
+685.594024,373.695770
+0
+1077987630
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:45
+0.010000
+<Glyphs>
+33.572121
+685.584024,340.123649
+685.584024,373.695770
+685.584024,340.123649
+685.584024,373.695770
+1
+####Gly: 1
+1
+2
+685.584024,340.123649
+685.584024,373.695770
+0
+1077987643
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:46
+0.010000
+<Glyphs>
+33.572566
+685.574024,340.123203
+685.574024,373.695770
+685.574024,340.123203
+685.574024,373.695770
+1
+####Gly: 1
+1
+2
+685.574024,340.123203
+685.574024,373.695770
+0
+1077987657
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:47
+0.010000
+<Glyphs>
+33.573064
+685.564024,340.122706
+685.564024,373.695770
+685.564024,340.122706
+685.564024,373.695770
+1
+####Gly: 1
+1
+2
+685.564024,340.122706
+685.564024,373.695770
+0
+1077987674
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:48
+0.010000
+<Glyphs>
+33.573615
+685.554024,340.122155
+685.554024,373.695770
+685.554024,340.122155
+685.554024,373.695770
+1
+####Gly: 1
+1
+2
+685.554024,340.122155
+685.554024,373.695770
+0
+1077987692
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:49
+0.010000
+<Glyphs>
+33.574218
+685.544024,340.121552
+685.544024,373.695770
+685.544024,340.121552
+685.544024,373.695770
+1
+####Gly: 1
+1
+2
+685.544024,340.121552
+685.544024,373.695770
+0
+1077987711
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:50
+0.010000
+<Glyphs>
+33.574873
+685.534024,340.120896
+685.534024,373.695770
+685.534024,340.120896
+685.534024,373.695770
+1
+####Gly: 1
+1
+2
+685.534024,340.120896
+685.534024,373.695770
+0
+1077987733
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:51
+0.010000
+<Glyphs>
+33.575582
+685.524024,340.120188
+685.524024,373.695770
+685.524024,340.120188
+685.524024,373.695770
+1
+####Gly: 1
+1
+2
+685.524024,340.120188
+685.524024,373.695770
+0
+1077987756
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:52
+0.010000
+<Glyphs>
+33.576343
+685.514024,340.119427
+685.514024,373.695770
+685.514024,340.119427
+685.514024,373.695770
+1
+####Gly: 1
+1
+2
+685.514024,340.119427
+685.514024,373.695770
+0
+1077987781
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:53
+0.010000
+<Glyphs>
+33.577157
+685.504024,340.118613
+685.504024,373.695770
+685.504024,340.118613
+685.504024,373.695770
+1
+####Gly: 1
+1
+2
+685.504024,340.118613
+685.504024,373.695770
+0
+1077987808
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:54
+0.010000
+<Glyphs>
+33.578024
+685.494024,340.117746
+685.494024,373.695770
+685.494024,340.117746
+685.494024,373.695770
+1
+####Gly: 1
+1
+2
+685.494024,340.117746
+685.494024,373.695770
+0
+1077987836
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:55
+0.010000
+<Glyphs>
+33.578944
+685.484024,340.116826
+685.484024,373.695770
+685.484024,340.116826
+685.484024,373.695770
+1
+####Gly: 1
+1
+2
+685.484024,340.116826
+685.484024,373.695770
+0
+1077987866
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:56
+0.010000
+<Glyphs>
+33.579917
+685.474024,340.115853
+685.474024,373.695770
+685.474024,340.115853
+685.474024,373.695770
+1
+####Gly: 1
+1
+2
+685.474024,340.115853
+685.474024,373.695770
+0
+1077987898
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:57
+0.010000
+<Glyphs>
+33.580943
+685.464024,340.114827
+685.464024,373.695770
+685.464024,340.114827
+685.464024,373.695770
+1
+####Gly: 1
+1
+2
+685.464024,340.114827
+685.464024,373.695770
+0
+1077987932
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:58
+0.010000
+<Glyphs>
+33.582022
+685.454024,340.113748
+685.454024,373.695770
+685.454024,340.113748
+685.454024,373.695770
+1
+####Gly: 1
+1
+2
+685.454024,340.113748
+685.454024,373.695770
+0
+1077987967
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:59
+0.010000
+<Glyphs>
+33.583155
+685.444024,340.112615
+685.444024,373.695770
+685.444024,340.112615
+685.444024,373.695770
+1
+####Gly: 1
+1
+2
+685.444024,340.112615
+685.444024,373.695770
+0
+1077988004
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:60
+0.010000
+<Glyphs>
+33.584341
+685.434024,340.111429
+685.434024,373.695770
+685.434024,340.111429
+685.434024,373.695770
+1
+####Gly: 1
+1
+2
+685.434024,340.111429
+685.434024,373.695770
+0
+1077988043
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:61
+0.010000
+<Glyphs>
+33.585580
+685.424024,340.110189
+685.424024,373.695770
+685.424024,340.110189
+685.424024,373.695770
+1
+####Gly: 1
+1
+2
+685.424024,340.110189
+685.424024,373.695770
+0
+1077988084
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:62
+0.010000
+<Glyphs>
+33.586873
+685.414024,340.108896
+685.414024,373.695770
+685.414024,340.108896
+685.414024,373.695770
+1
+####Gly: 1
+1
+2
+685.414024,340.108896
+685.414024,373.695770
+0
+1077988126
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:63
+0.010000
+<Glyphs>
+33.588220
+685.404024,340.107550
+685.404024,373.695770
+685.404024,340.107550
+685.404024,373.695770
+1
+####Gly: 1
+1
+2
+685.404024,340.107550
+685.404024,373.695770
+0
+1077988170
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:64
+0.010000
+<Glyphs>
+33.589621
+685.394024,340.106149
+685.394024,373.695770
+685.394024,340.106149
+685.394024,373.695770
+1
+####Gly: 1
+1
+2
+685.394024,340.106149
+685.394024,373.695770
+0
+1077988216
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:65
+0.010000
+<Glyphs>
+33.591075
+685.384024,340.104694
+685.384024,373.695770
+685.384024,340.104694
+685.384024,373.695770
+1
+####Gly: 1
+1
+2
+685.384024,340.104694
+685.384024,373.695770
+0
+1077988264
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:66
+0.010000
+<Glyphs>
+33.592584
+685.374024,340.103186
+685.374024,373.695770
+685.374024,340.103186
+685.374024,373.695770
+1
+####Gly: 1
+1
+2
+685.374024,340.103186
+685.374024,373.695770
+0
+1077988313
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:67
+0.010000
+<Glyphs>
+33.594147
+685.364024,340.101623
+685.364024,373.695770
+685.364024,340.101623
+685.364024,373.695770
+1
+####Gly: 1
+1
+2
+685.364024,340.101623
+685.364024,373.695770
+0
+1077988365
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:68
+0.010000
+<Glyphs>
+33.595764
+685.354024,340.100005
+685.354024,373.695770
+685.354024,340.100005
+685.354024,373.695770
+1
+####Gly: 1
+1
+2
+685.354024,340.100005
+685.354024,373.695770
+0
+1077988418
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:69
+0.010000
+<Glyphs>
+33.597436
+685.344024,340.098334
+685.344024,373.695770
+685.344024,340.098334
+685.344024,373.695770
+1
+####Gly: 1
+1
+2
+685.344024,340.098334
+685.344024,373.695770
+0
+1077988472
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:70
+0.010000
+<Glyphs>
+33.599162
+685.334024,340.096607
+685.334024,373.695770
+685.334024,340.096607
+685.334024,373.695770
+1
+####Gly: 1
+1
+2
+685.334024,340.096607
+685.334024,373.695770
+0
+1077988529
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:71
+0.010000
+<Glyphs>
+33.600943
+685.324024,340.094826
+685.324024,373.695770
+685.324024,340.094826
+685.324024,373.695770
+1
+####Gly: 1
+1
+2
+685.324024,340.094826
+685.324024,373.695770
+0
+1077988587
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:72
+0.010000
+<Glyphs>
+33.602779
+685.314024,340.092990
+685.314024,373.695770
+685.314024,340.092990
+685.314024,373.695770
+1
+####Gly: 1
+1
+2
+685.314024,340.092990
+685.314024,373.695770
+0
+1077988647
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:73
+0.010000
+<Glyphs>
+33.604671
+685.304024,340.091099
+685.304024,373.695770
+685.304024,340.091099
+685.304024,373.695770
+1
+####Gly: 1
+1
+2
+685.304024,340.091099
+685.304024,373.695770
+0
+1077988709
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+1
+2
+####graph NO:8
+9
+1905.398864
+659.807255,340.102411
+660.397255,371.889128
+151.312255,121.368411
+151.012255,153.132221
+60
+####Group elem NO:1
+0.010000
+<Glyphs>
+31.786718
+660.397255,340.102411
+660.397255,371.889128
+660.397255,340.102411
+660.397255,371.889128
+1
+####Gly: 1
+1
+2
+660.397255,340.102411
+660.397255,371.889128
+0
+1077922150
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:2
+0.010000
+<Glyphs>
+31.783646
+660.387255,340.103947
+660.387255,371.887593
+660.387255,340.103947
+660.387255,371.887593
+1
+####Gly: 1
+1
+2
+660.387255,340.103947
+660.387255,371.887593
+0
+1077921949
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:3
+0.010000
+<Glyphs>
+31.780683
+660.377255,340.105428
+660.377255,371.886111
+660.377255,340.105428
+660.377255,371.886111
+1
+####Gly: 1
+1
+2
+660.377255,340.105428
+660.377255,371.886111
+0
+1077921754
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:4
+0.010000
+<Glyphs>
+31.777827
+660.367255,340.106856
+660.367255,371.884683
+660.367255,340.106856
+660.367255,371.884683
+1
+####Gly: 1
+1
+2
+660.367255,340.106856
+660.367255,371.884683
+0
+1077921567
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:5
+0.010000
+<Glyphs>
+31.775080
+660.357255,340.108230
+660.357255,371.883310
+660.357255,340.108230
+660.357255,371.883310
+1
+####Gly: 1
+1
+2
+660.357255,340.108230
+660.357255,371.883310
+0
+1077921387
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:6
+0.010000
+<Glyphs>
+31.772440
+660.347255,340.109550
+660.347255,371.881990
+660.347255,340.109550
+660.347255,371.881990
+1
+####Gly: 1
+1
+2
+660.347255,340.109550
+660.347255,371.881990
+0
+1077921214
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:7
+0.010000
+<Glyphs>
+31.769907
+660.337255,340.110816
+660.337255,371.880723
+660.337255,340.110816
+660.337255,371.880723
+1
+####Gly: 1
+1
+2
+660.337255,340.110816
+660.337255,371.880723
+0
+1077921048
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:8
+0.010000
+<Glyphs>
+31.767482
+660.327255,340.112029
+660.327255,371.879511
+660.327255,340.112029
+660.327255,371.879511
+1
+####Gly: 1
+1
+2
+660.327255,340.112029
+660.327255,371.879511
+0
+1077920889
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:9
+0.010000
+<Glyphs>
+31.765163
+660.317255,340.113188
+660.317255,371.878351
+660.317255,340.113188
+660.317255,371.878351
+1
+####Gly: 1
+1
+2
+660.317255,340.113188
+660.317255,371.878351
+0
+1077920737
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:10
+0.010000
+<Glyphs>
+31.762952
+660.307255,340.114294
+660.307255,371.877245
+660.307255,340.114294
+660.307255,371.877245
+1
+####Gly: 1
+1
+2
+660.307255,340.114294
+660.307255,371.877245
+0
+1077920592
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:11
+0.010000
+<Glyphs>
+31.760846
+660.297255,340.115347
+660.297255,371.876193
+660.297255,340.115347
+660.297255,371.876193
+1
+####Gly: 1
+1
+2
+660.297255,340.115347
+660.297255,371.876193
+0
+1077920454
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:12
+0.010000
+<Glyphs>
+31.758847
+660.287255,340.116346
+660.287255,371.875193
+660.287255,340.116346
+660.287255,371.875193
+1
+####Gly: 1
+1
+2
+660.287255,340.116346
+660.287255,371.875193
+0
+1077920323
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:13
+0.010000
+<Glyphs>
+31.756954
+660.277255,340.117292
+660.277255,371.874247
+660.277255,340.117292
+660.277255,371.874247
+1
+####Gly: 1
+1
+2
+660.277255,340.117292
+660.277255,371.874247
+0
+1077920199
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:14
+0.010000
+<Glyphs>
+31.755168
+660.267255,340.118186
+660.267255,371.873354
+660.267255,340.118186
+660.267255,371.873354
+1
+####Gly: 1
+1
+2
+660.267255,340.118186
+660.267255,371.873354
+0
+1077920082
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:15
+0.010000
+<Glyphs>
+31.753487
+660.257255,340.119026
+660.257255,371.872513
+660.257255,340.119026
+660.257255,371.872513
+1
+####Gly: 1
+1
+2
+660.257255,340.119026
+660.257255,371.872513
+0
+1077919972
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:16
+0.010000
+<Glyphs>
+31.751912
+660.247255,340.119814
+660.247255,371.871725
+660.247255,340.119814
+660.247255,371.871725
+1
+####Gly: 1
+1
+2
+660.247255,340.119814
+660.247255,371.871725
+0
+1077919869
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:17
+0.010000
+<Glyphs>
+31.750442
+660.237255,340.120549
+660.237255,371.870991
+660.237255,340.120549
+660.237255,371.870991
+1
+####Gly: 1
+1
+2
+660.237255,340.120549
+660.237255,371.870991
+0
+1077919772
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:18
+0.010000
+<Glyphs>
+31.749078
+660.227255,340.121231
+660.227255,371.870309
+660.227255,340.121231
+660.227255,371.870309
+1
+####Gly: 1
+1
+2
+660.227255,340.121231
+660.227255,371.870309
+0
+1077919683
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:19
+0.010000
+<Glyphs>
+31.747819
+660.217255,340.121860
+660.217255,371.869679
+660.217255,340.121860
+660.217255,371.869679
+1
+####Gly: 1
+1
+2
+660.217255,340.121860
+660.217255,371.869679
+0
+1077919601
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:20
+0.010000
+<Glyphs>
+31.746666
+660.207255,340.122437
+660.207255,371.869103
+660.207255,340.122437
+660.207255,371.869103
+1
+####Gly: 1
+1
+2
+660.207255,340.122437
+660.207255,371.869103
+0
+1077919525
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:21
+0.010000
+<Glyphs>
+31.745617
+660.197255,340.122961
+660.197255,371.868578
+660.197255,340.122961
+660.197255,371.868578
+1
+####Gly: 1
+1
+2
+660.197255,340.122961
+660.197255,371.868578
+0
+1077919456
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:22
+0.010000
+<Glyphs>
+31.744674
+660.187255,340.123433
+660.187255,371.868107
+660.187255,340.123433
+660.187255,371.868107
+1
+####Gly: 1
+1
+2
+660.187255,340.123433
+660.187255,371.868107
+0
+1077919394
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:23
+0.010000
+<Glyphs>
+31.743836
+660.177255,340.123852
+660.177255,371.867688
+660.177255,340.123852
+660.177255,371.867688
+1
+####Gly: 1
+1
+2
+660.177255,340.123852
+660.177255,371.867688
+0
+1077919340
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:24
+0.010000
+<Glyphs>
+31.743103
+660.167255,340.124218
+660.167255,371.867321
+660.167255,340.124218
+660.167255,371.867321
+1
+####Gly: 1
+1
+2
+660.167255,340.124218
+660.167255,371.867321
+0
+1077919291
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:25
+0.010000
+<Glyphs>
+31.742474
+660.157255,340.124533
+660.157255,371.867007
+660.157255,340.124533
+660.157255,371.867007
+1
+####Gly: 1
+1
+2
+660.157255,340.124533
+660.157255,371.867007
+0
+1077919250
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:26
+0.010000
+<Glyphs>
+31.741950
+660.147255,340.124794
+660.147255,371.866745
+660.147255,340.124794
+660.147255,371.866745
+1
+####Gly: 1
+1
+2
+660.147255,340.124794
+660.147255,371.866745
+0
+1077919216
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:27
+0.010000
+<Glyphs>
+31.741532
+660.137255,340.125004
+660.137255,371.866535
+660.137255,340.125004
+660.137255,371.866535
+1
+####Gly: 1
+1
+2
+660.137255,340.125004
+660.137255,371.866535
+0
+1077919189
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:28
+0.010000
+<Glyphs>
+31.741218
+660.127255,340.125161
+660.127255,371.866378
+660.127255,340.125161
+660.127255,371.866378
+1
+####Gly: 1
+1
+2
+660.127255,340.125161
+660.127255,371.866378
+0
+1077919168
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:29
+0.010000
+<Glyphs>
+31.741008
+660.117255,340.125266
+660.117255,371.866274
+660.117255,340.125266
+660.117255,371.866274
+1
+####Gly: 1
+1
+2
+660.117255,340.125266
+660.117255,371.866274
+0
+1077919154
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:30
+0.010000
+<Glyphs>
+31.740903
+660.107255,340.125318
+660.107255,371.866221
+660.107255,340.125318
+660.107255,371.866221
+1
+####Gly: 1
+1
+2
+660.107255,340.125318
+660.107255,371.866221
+0
+1077919147
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:31
+0.010000
+<Glyphs>
+31.786718
+659.807255,340.102411
+659.807255,371.889128
+659.807255,340.102411
+659.807255,371.889128
+1
+####Gly: 1
+1
+2
+659.807255,340.102411
+659.807255,371.889128
+0
+1077922150
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:32
+0.010000
+<Glyphs>
+31.783646
+659.817255,340.103947
+659.817255,371.887593
+659.817255,340.103947
+659.817255,371.887593
+1
+####Gly: 1
+1
+2
+659.817255,340.103947
+659.817255,371.887593
+0
+1077921949
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:33
+0.010000
+<Glyphs>
+31.780683
+659.827255,340.105428
+659.827255,371.886111
+659.827255,340.105428
+659.827255,371.886111
+1
+####Gly: 1
+1
+2
+659.827255,340.105428
+659.827255,371.886111
+0
+1077921754
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:34
+0.010000
+<Glyphs>
+31.777827
+659.837255,340.106856
+659.837255,371.884683
+659.837255,340.106856
+659.837255,371.884683
+1
+####Gly: 1
+1
+2
+659.837255,340.106856
+659.837255,371.884683
+0
+1077921567
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:35
+0.010000
+<Glyphs>
+31.775080
+659.847255,340.108230
+659.847255,371.883310
+659.847255,340.108230
+659.847255,371.883310
+1
+####Gly: 1
+1
+2
+659.847255,340.108230
+659.847255,371.883310
+0
+1077921387
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:36
+0.010000
+<Glyphs>
+31.772440
+659.857255,340.109550
+659.857255,371.881990
+659.857255,340.109550
+659.857255,371.881990
+1
+####Gly: 1
+1
+2
+659.857255,340.109550
+659.857255,371.881990
+0
+1077921214
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:37
+0.010000
+<Glyphs>
+31.769907
+659.867255,340.110816
+659.867255,371.880723
+659.867255,340.110816
+659.867255,371.880723
+1
+####Gly: 1
+1
+2
+659.867255,340.110816
+659.867255,371.880723
+0
+1077921048
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:38
+0.010000
+<Glyphs>
+31.767482
+659.877255,340.112029
+659.877255,371.879511
+659.877255,340.112029
+659.877255,371.879511
+1
+####Gly: 1
+1
+2
+659.877255,340.112029
+659.877255,371.879511
+0
+1077920889
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:39
+0.010000
+<Glyphs>
+31.765163
+659.887255,340.113188
+659.887255,371.878351
+659.887255,340.113188
+659.887255,371.878351
+1
+####Gly: 1
+1
+2
+659.887255,340.113188
+659.887255,371.878351
+0
+1077920737
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:40
+0.010000
+<Glyphs>
+31.762952
+659.897255,340.114294
+659.897255,371.877245
+659.897255,340.114294
+659.897255,371.877245
+1
+####Gly: 1
+1
+2
+659.897255,340.114294
+659.897255,371.877245
+0
+1077920592
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:41
+0.010000
+<Glyphs>
+31.760846
+659.907255,340.115347
+659.907255,371.876193
+659.907255,340.115347
+659.907255,371.876193
+1
+####Gly: 1
+1
+2
+659.907255,340.115347
+659.907255,371.876193
+0
+1077920454
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:42
+0.010000
+<Glyphs>
+31.758847
+659.917255,340.116346
+659.917255,371.875193
+659.917255,340.116346
+659.917255,371.875193
+1
+####Gly: 1
+1
+2
+659.917255,340.116346
+659.917255,371.875193
+0
+1077920323
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:43
+0.010000
+<Glyphs>
+31.756954
+659.927255,340.117292
+659.927255,371.874247
+659.927255,340.117292
+659.927255,371.874247
+1
+####Gly: 1
+1
+2
+659.927255,340.117292
+659.927255,371.874247
+0
+1077920199
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:44
+0.010000
+<Glyphs>
+31.755168
+659.937255,340.118186
+659.937255,371.873354
+659.937255,340.118186
+659.937255,371.873354
+1
+####Gly: 1
+1
+2
+659.937255,340.118186
+659.937255,371.873354
+0
+1077920082
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:45
+0.010000
+<Glyphs>
+31.753487
+659.947255,340.119026
+659.947255,371.872513
+659.947255,340.119026
+659.947255,371.872513
+1
+####Gly: 1
+1
+2
+659.947255,340.119026
+659.947255,371.872513
+0
+1077919972
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:46
+0.010000
+<Glyphs>
+31.751912
+659.957255,340.119814
+659.957255,371.871725
+659.957255,340.119814
+659.957255,371.871725
+1
+####Gly: 1
+1
+2
+659.957255,340.119814
+659.957255,371.871725
+0
+1077919869
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:47
+0.010000
+<Glyphs>
+31.750442
+659.967255,340.120549
+659.967255,371.870991
+659.967255,340.120549
+659.967255,371.870991
+1
+####Gly: 1
+1
+2
+659.967255,340.120549
+659.967255,371.870991
+0
+1077919772
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:48
+0.010000
+<Glyphs>
+31.749078
+659.977255,340.121231
+659.977255,371.870309
+659.977255,340.121231
+659.977255,371.870309
+1
+####Gly: 1
+1
+2
+659.977255,340.121231
+659.977255,371.870309
+0
+1077919683
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:49
+0.010000
+<Glyphs>
+31.747819
+659.987255,340.121860
+659.987255,371.869679
+659.987255,340.121860
+659.987255,371.869679
+1
+####Gly: 1
+1
+2
+659.987255,340.121860
+659.987255,371.869679
+0
+1077919601
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:50
+0.010000
+<Glyphs>
+31.746666
+659.997255,340.122437
+659.997255,371.869103
+659.997255,340.122437
+659.997255,371.869103
+1
+####Gly: 1
+1
+2
+659.997255,340.122437
+659.997255,371.869103
+0
+1077919525
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:51
+0.010000
+<Glyphs>
+31.745617
+660.007255,340.122961
+660.007255,371.868578
+660.007255,340.122961
+660.007255,371.868578
+1
+####Gly: 1
+1
+2
+660.007255,340.122961
+660.007255,371.868578
+0
+1077919456
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:52
+0.010000
+<Glyphs>
+31.744674
+660.017255,340.123433
+660.017255,371.868107
+660.017255,340.123433
+660.017255,371.868107
+1
+####Gly: 1
+1
+2
+660.017255,340.123433
+660.017255,371.868107
+0
+1077919394
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:53
+0.010000
+<Glyphs>
+31.743836
+660.027255,340.123852
+660.027255,371.867688
+660.027255,340.123852
+660.027255,371.867688
+1
+####Gly: 1
+1
+2
+660.027255,340.123852
+660.027255,371.867688
+0
+1077919340
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:54
+0.010000
+<Glyphs>
+31.743103
+660.037255,340.124218
+660.037255,371.867321
+660.037255,340.124218
+660.037255,371.867321
+1
+####Gly: 1
+1
+2
+660.037255,340.124218
+660.037255,371.867321
+0
+1077919291
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:55
+0.010000
+<Glyphs>
+31.742474
+660.047255,340.124533
+660.047255,371.867007
+660.047255,340.124533
+660.047255,371.867007
+1
+####Gly: 1
+1
+2
+660.047255,340.124533
+660.047255,371.867007
+0
+1077919250
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:56
+0.010000
+<Glyphs>
+31.741950
+660.057255,340.124794
+660.057255,371.866745
+660.057255,340.124794
+660.057255,371.866745
+1
+####Gly: 1
+1
+2
+660.057255,340.124794
+660.057255,371.866745
+0
+1077919216
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:57
+0.010000
+<Glyphs>
+31.741532
+660.067255,340.125004
+660.067255,371.866535
+660.067255,340.125004
+660.067255,371.866535
+1
+####Gly: 1
+1
+2
+660.067255,340.125004
+660.067255,371.866535
+0
+1077919189
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:58
+0.010000
+<Glyphs>
+31.741218
+660.077255,340.125161
+660.077255,371.866378
+660.077255,340.125161
+660.077255,371.866378
+1
+####Gly: 1
+1
+2
+660.077255,340.125161
+660.077255,371.866378
+0
+1077919168
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:59
+0.010000
+<Glyphs>
+31.741008
+660.087255,340.125266
+660.087255,371.866274
+660.087255,340.125266
+660.087255,371.866274
+1
+####Gly: 1
+1
+2
+660.087255,340.125266
+660.087255,371.866274
+0
+1077919154
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+####Group elem NO:60
+0.010000
+<Glyphs>
+31.740903
+660.097255,340.125318
+660.097255,371.866221
+660.097255,340.125318
+660.097255,371.866221
+1
+####Gly: 1
+1
+2
+660.097255,340.125318
+660.097255,371.866221
+0
+1077919147
+0
+<Vision Feature>
+0
+<End Vision Feature>
+<End Glyphs>
+1
+1
+<Crafts>
+-1
+0.0
+<PWM Control>
+1
+0
+0
+<End PWM Control>
+0.0
+0.0
+<GuideCurve Para>
+0
+90.000000
+2.000000
+1.000000
+0
+0
+90.000000
+2.000000
+1.000000
+<End GuideCurve Para>
+<coolPos Para>
+0
+<End coolPos Para>
+<End Crafts>
+1
+2
+<End Graphs>
+<Begin Vision>
+0
+<End Vision>
+0
+0.0
+0.000000,0.000000
+0.000000,0.000000
+eof

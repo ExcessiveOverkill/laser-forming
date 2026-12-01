@@ -1,0 +1,10 @@
+# Job/data files are CRLF text that the vendor software reads byte-for-byte: never let git rewrite line endings.
+*.chf -text
+*.aut -text
+*.dxf -text
+*.xml -text
+*.lfproj -text
+*.json -text
+*.csv -text
+*.pcapng binary
+*.png binary
